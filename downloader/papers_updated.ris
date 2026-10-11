@@ -536,6 +536,7 @@ SN  - 978-3-030-29515-8 978-3-030-29516-5
 UR  - http://link.springer.com/10.1007/978-3-030-29516-5_80
 AN  - rayyan-642307500
 KW  - source:springer
+N1  - <div data-schema-version="9"><p>n</p></div>
 ER  - 
 
 TY  - JOUR
@@ -873,6 +874,7 @@ SN  - 978-981-96-7759-7 978-981-96-7760-3
 UR  - https://link.springer.com/10.1007/978-981-96-7760-3_7
 AN  - rayyan-642307257
 KW  - source:springer
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - JOUR
@@ -893,6 +895,7 @@ UR  - https://link.springer.com/10.1186/s13007-026-01521-w
 AN  - rayyan-642307244
 Y2  - 0003/01/01/
 KW  - source:springer
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - JOUR
@@ -935,6 +938,7 @@ UR  - https://link.springer.com/10.1007/s43926-025-00227-0
 AN  - rayyan-642307238
 Y2  - 0010/01/01/
 KW  - source:springer
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - JOUR
@@ -961,6 +965,7 @@ Y2  - 0001/01/01/
 N1  - <p>Export Date: 01 August 2026; Cited By: 2</p>
 KW  - source:scopus
 KW  - source:tf
+N1  - <div data-schema-version="9"><p>n</p></div>
 ER  - 
 
 TY  - JOUR
@@ -984,6 +989,7 @@ Y2  - 0003/01/01/
 N1  - <p>Export Date: 01 August 2026; Cited By: 1</p>
 KW  - source:scopus
 KW  - source:tf
+N1  - <div data-schema-version="9"><p>n</p></div>
 ER  - 
 
 TY  - JOUR
@@ -1038,6 +1044,7 @@ L1  - https://www.tandfonline.com/doi/pdf/10.1080/12460125.2026.2662330
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
 KW  - source:tf
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - CONF
@@ -1056,6 +1063,8 @@ UR  - https://www.scopus.com/pages/publications/85204439657?origin=resultslist
 AN  - rayyan-642305017
 N1  - <p>Export Date: 01 August 2026; Cited By: 10</p>
 KW  - source:scopus
+DO  - 10.18653/v1/2024.climatenlp-1.3
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - JOUR
@@ -1095,6 +1104,7 @@ UR  - https://www.scopus.com/pages/publications/85206081009?origin=resultslist
 AN  - rayyan-642304933
 N1  - <p>Export Date: 01 August 2026; Cited By: 1</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -1119,6 +1129,7 @@ UR  - https://www.scopus.com/pages/publications/85175949873?origin=resultslist
 AN  - rayyan-642304918
 N1  - <p>Export Date: 01 August 2026; Cited By: 110</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - JOUR
@@ -1137,6 +1148,7 @@ AN  - rayyan-642304906
 L1  - https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=9672157&ref=
 N1  - <p>Export Date: 01 August 2026; Cited By: 200</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>n</p></div>
 ER  - 
 
 TY  - JOUR

@@ -1,0 +1,69 @@
+04:18:17 launched msedge
+04:18:17 tab opened
+04:18:17 navigated: https://login.www.sndl1.arn.dz/login
+04:18:38 navigated: https://www.sndl.cerist.dz/login.php?pr=1&url=^U
+04:18:38 navigated: https://login.www.sndl1.arn.dz/menu
+04:18:38 tab opened
+04:18:45 navigated: chrome-error://chromewebdata/
+04:18:46 navigated: https://link.springer.com/chapter/10.1007/978-3-030-29516-5_80
+04:19:30 navigated: https://link-springer-com.www.sndl1.arn.dz/chapter/10.1007/978-981-96-7760-3_7
+04:19:33 tab opened
+04:19:33 navigated: 
+04:19:33 navigated: edge://downloads-hub/
+04:22:51 tab closed: edge://downloads-hub/
+04:23:10 navigated: https://link-springer-com.www.sndl1.arn.dz/article/10.1186/s13007-026-01521-w
+04:23:14 tab opened
+04:23:14 navigated: 
+04:23:14 navigated: edge://downloads-hub/
+04:23:44 tab closed: edge://downloads-hub/
+04:23:47 tab opened
+04:23:47 navigated: 
+04:23:47 navigated: edge://downloads-hub/
+04:23:53 tab closed: edge://downloads-hub/
+04:24:28 navigated: https://link-springer-com.www.sndl1.arn.dz/article/10.1007/s43926-025-00227-0
+04:24:31 tab opened
+04:24:31 navigated: 
+04:24:31 navigated: edge://downloads-hub/
+04:24:36 tab closed: edge://downloads-hub/
+04:25:07 navigated: https://www-tandfonline-com.www.sndl1.arn.dz/doi/full/10.1080/1389224X.2025.2610194
+04:25:14 tab opened
+04:25:20 PDF response: https://www-tandfonline-com.www.sndl1.arn.dz/doi/pdfdirect/10.1080/1389224X.2025.2610194?hmac=1791707110-YiBSvYhY3ojJ4V71kraNlwzEZ
+04:25:36 navigated: https://www-tandfonline-com.www.sndl1.arn.dz/doi/epdf/10.1080/1389224X.2025.2610194?needAccess=true
+04:25:39 tab closed: https://www-tandfonline-com.www.sndl1.arn.dz/doi/epdf/10.1080/1389224X.2025.2610194?needAccess=true
+04:26:06 navigated: https://www-tandfonline-com.www.sndl1.arn.dz/doi/full/10.1080/00207543.2026.2639731
+04:26:12 tab opened
+04:26:14 PDF response: https://www-tandfonline-com.www.sndl1.arn.dz/doi/pdfdirect/10.1080/00207543.2026.2639731?hmac=1791707169-O%2BYDXqFJ0kFVI4sbaOCtC9h
+04:26:14 PDF response: https://www-tandfonline-com.www.sndl1.arn.dz/doi/pdfdirect/10.1080/00207543.2026.2639731?hmac=1791707169-O%2BYDXqFJ0kFVI4sbaOCtC9h
+04:26:20 navigated: https://www-tandfonline-com.www.sndl1.arn.dz/doi/epdf/10.1080/00207543.2026.2639731?needAccess=true
+04:26:37 tab closed: https://www-tandfonline-com.www.sndl1.arn.dz/doi/epdf/10.1080/00207543.2026.2639731?needAccess=true
+04:26:54 navigated: https://www-tandfonline-com.www.sndl1.arn.dz/doi/full/10.1080/12460125.2026.2662330
+04:26:58 tab opened
+04:27:00 PDF response: https://www-tandfonline-com.www.sndl1.arn.dz/doi/pdfdirect/10.1080/12460125.2026.2662330?hmac=1791707215-rf95OCbvm4FzeRBk2p%2FVIoB
+04:27:01 PDF response: https://www-tandfonline-com.www.sndl1.arn.dz/doi/pdfdirect/10.1080/12460125.2026.2662330?hmac=1791707215-rf95OCbvm4FzeRBk2p%2FVIoB
+04:27:05 navigated: https://www-tandfonline-com.www.sndl1.arn.dz/doi/epdf/10.1080/12460125.2026.2662330?needAccess=true
+04:27:10 PDF response: https://www-tandfonline-com.www.sndl1.arn.dz/doi/pdf/10.1080/12460125.2026.2662330?download=true
+04:27:10 tab opened
+04:27:10 tab closed: 
+04:27:10 tab opened
+04:27:10 navigated: 
+04:27:10 navigated: edge://downloads-hub/
+04:27:12 tab closed: https://www-tandfonline-com.www.sndl1.arn.dz/doi/epdf/10.1080/12460125.2026.2662330?needAccess=true
+04:27:14 tab closed: edge://downloads-hub/
+04:27:49 navigated: https://aclanthology.org/2024.climatenlp-1.3/
+04:27:51 PDF response: https://aclanthology.org/2024.climatenlp-1.3.pdf
+04:27:51 tab opened
+04:27:51 navigated: 
+04:27:51 navigated: edge://downloads-hub/
+04:27:57 tab closed: edge://downloads-hub/
+04:28:27 navigated: https://elibrary.asabe.org/abstract.asp?JID=5&AID=54830&CID=ana2024&T=1
+04:28:30 navigated: https://elibrary.asabe.org/login.aspx?search=0&JID=5&AID=54830&CID=ana2024&v=&i=&T=2
+04:29:27 navigated: https://www.nature.com/articles/s43016-023-00867-x
+04:29:39 PDF response: https://media.springernature.com/original/springer-static/esm/art%3A10.1038%2Fs43016-023-00867-x/MediaObjects/43016_2023_867_MOESM
+04:29:39 tab opened
+04:29:39 navigated: 
+04:29:39 navigated: edge://downloads-hub/
+04:29:54 tab closed: edge://downloads-hub/
+04:30:21 navigated: https://ieeexplore-ieee-org.www.sndl1.arn.dz/document/9672157/
+04:30:22 navigated: https://ieeexplore-ieee-org.www.sndl1.arn.dz/document/9672157/
+04:30:23 navigated: https://ieeexplore-ieee-org.www.sndl1.arn.dz/document/9672157/
+04:30:24 navigated: https://ieeexplore-ieee-org.www.sndl1.arn.dz/document/9672157/

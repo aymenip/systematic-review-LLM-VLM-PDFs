@@ -1,0 +1,6 @@
+2026/10/11-04:29:37.063 1030 Creating DB C:\Users\aymen\Documents\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_msedge\Default\IndexedDB\https_www.nature.com_0.indexeddb.leveldb since it was missing.
+2026/10/11-04:29:37.068 1030 Reusing MANIFEST C:\Users\aymen\Documents\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_msedge\Default\IndexedDB\https_www.nature.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/10/11-04:29:38.170 1abc Level-0 table #5: started
+2026/10/11-04:29:38.172 1abc Level-0 table #5: 2908 bytes OK
+2026/10/11-04:29:38.174 1abc Delete type=0 #3
+2026/10/11-04:29:38.174 1abc Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
