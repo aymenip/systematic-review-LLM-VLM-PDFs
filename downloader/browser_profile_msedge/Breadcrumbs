@@ -1,0 +1,47 @@
+0:01:48 Tab3 PageLoad
+0:01:49 Tab3 StartNav68 #renderer-script #auto_subframe
+0:01:49 Tab3 FinishNav68
+0:01:49 Tab3 StartNav69 #renderer-script #auto_subframe
+0:01:49 Tab3 FinishNav69
+0:01:50 Tab3 PageLoad
+0:01:50 Tab3 PageLoad
+0:01:55 Widget Closed: StatusBubble
+0:01:56 Tab3 StartNav70 #renderer-user #link
+0:01:56 Tab3 FinishNav70
+0:01:56 Tab3 StartNav71 #renderer-script #auto_subframe
+0:01:56 Tab3 FinishNav71
+0:01:56 Tab3 PageLoad
+0:01:56 Tab3 PageLoad
+0:01:58 Widget Closed: TooltipAura
+0:02:16 Tab3 StartNav72 #typed
+0:02:16 Tab3 FinishNav72
+0:02:17 Tab3 PageLoad
+0:02:17 Tab3 StartNav73 #renderer-script #link
+0:02:17 Tab3 FinishNav73
+0:02:18 Tab3 StartNav74 #renderer-script #auto_subframe
+0:02:18 Tab3 FinishNav74
+0:02:18 Tab3 PageLoad
+0:02:18 Tab3 StartNav75 #renderer-script #auto_subframe
+0:02:18 Tab3 FinishNav75
+0:02:18 Tab3 PageLoad
+0:02:18 Tab3 PageLoad
+0:02:18 Tab3 StartNav76 #renderer-script #auto_subframe
+0:02:18 Tab3 FinishNav76
+0:02:18 Tab3 PageLoad
+0:02:18 Widget Closed: StatusBubble
+0:02:18 Browser1 Insert active Tab4 at 1
+0:02:18 Tab4 StartNav77 #renderer-user #link
+0:02:18 Tab4 FinishNav77
+0:02:18 Tab4 PageLoad
+0:02:20 Tab4 StartNav78 #renderer-user #link
+0:02:20 Tab4 FinishNav78
+0:02:20 Tab4 PageLoad
+0:02:23 Widget Closed: StatusBubble
+0:02:23 Browser1 Insert active Tab5 at 2
+0:02:23 Tab5 StartNav79 #renderer-user #link
+0:02:24 Tab5 FinishNav79
+0:02:24 Tab5 PageLoad
+0:02:24 Tab5 StartNav80 #renderer-script #link
+0:02:24 Tab5 FinishNav80
+0:02:24 Tab5 PageLoad
+0:02:26 Microsoft.Shutdown.ExitIgnoreUnloadHandlers

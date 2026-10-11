@@ -10,3 +10,15 @@
 2026-10-11T04:28:55,nh,Effective integration of vision foundational models for semantic segmentation to quantify grape foliage powdery mildew infection,10.13031/aim.202401108,"unknown site, no download button found: https://elibrary.asabe.org/login.aspx?search=0&JID=5&AID=54830&CID=ana2024&v=&i=&T=2"
 2026-10-11T04:29:54,d,Large language models and agricultural extension services,10.1038/s43016-023-00867-x,Large language models and agricultural extension services.pdf
 2026-10-11T04:30:24,n,Rice-Fusion: A Multimodality Data Fusion Framework for Rice Disease Diagnosis,10.1109/ACCESS.2022.3140815,no PDF button / no access
+2026-10-11T22:48:47,d,Detection of citrus diseases in complex backgrounds based on image–text multimodal fusion and knowledge assistance,10.3389/fpls.2023.1280365,Detection of citrus diseases in complex backgrounds based on image–text multimodal fusion and knowledge assistance.pdf
+2026-10-11T22:50:58,n,GPT-aided diagnosis on agricultural image based on a new light YOLOPC,10.1016/j.compag.2023.108168,no PDF button / no access
+2026-10-11T22:56:10,error,Visual question answering model for fruit tree disease decision-making based on multimodal deep learning,10.3389/fpls.2022.1064399,"TimeoutError: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to ""https://www.frontiersin.org/articles/10.3389/fpls.2022.1064399/full"", waiting until ""domcontentloaded""
+"
+2026-10-11T22:56:50,n,Integrating Virtual Reality and Artificial Intelligence in Agricultural Planning: Insights from the V.A.I.F.A.R.M. Application,10.1007/978-3-031-71707-9_28,no PDF button / no access
+2026-10-11T22:57:19,d,LEVERAGING GENERATIVE AI FOR DATA ANALYSIS IN FARM MANAGEMENT,10.13031/aea.16429,LEVERAGING GENERATIVE AI FOR DATA ANALYSIS IN FARM MANAGEMENT.pdf
+2026-10-11T22:58:10,n,Integrating Language Models and Machine Learning for Crop Disease Detection for Farmer Guidance,,no PDF button / no access
+2026-10-11T23:01:30,d,Visual question answering model for fruit tree disease decision-making based on multimodal deep learning,10.3389/fpls.2022.1064399,Visual question answering model for fruit tree disease decision-making based on multimodal deep learning.pdf
+2026-10-11T23:02:09,nh,Enhancing Named Entity Recognition for Agricultural Commodity Monitoring with Large Language Models,10.1145/3642970.3655846,"unknown site, no download button found: https://dl.acm.org/doi/10.1145/3642970.3655846"
+2026-10-11T23:02:43,nh,Text processing using LLM for automatic creation of agricultural crops knowledge bases,10.1051/bioconf/202413001029,"unknown site, no download button found: https://www.bio-conferences.org/articles/bioconf/abs/2024/49/bioconf_bft2024_01029/bioconf_bft2024_01029.html"
