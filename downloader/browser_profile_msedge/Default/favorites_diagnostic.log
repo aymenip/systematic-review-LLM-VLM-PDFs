@@ -54,3 +54,47 @@
 2026-10-11 22:00:55.112: [INFO] BookmarksLoadDropped droppedNodes=0
 2026-10-11 22:00:55.112: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
 2026-10-11 22:03:21.927: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-12 20:08:03.871: [INFO] CurrentProfilePath: D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_msedge\Default
+2026-10-12 20:08:03.871: [INFO] Profiles total count: 1
+2026-10-12 20:08:03.871: [INFO] Profile: name=Personal path=D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_msedge\Default lastActive=2026-10-11T22:03:10.327Z
+2026-10-12 20:08:03.871: [INFO] LastUsedProfileDir: D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_msedge\Default
+2026-10-12 20:08:03.871: [INFO] MostRecentlyActiveProfile: name=Personal path=D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_msedge\Default lastActive=2026-10-11T22:03:10.327Z
+2026-10-12 20:08:03.871: [INFO] VisibilityChanged: 0
+2026-10-12 20:08:03.906: [INFO] OnDoneLoading sync enabled: 0
+2026-10-12 20:08:03.906: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-12 20:08:03.906: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-12 20:08:03.906: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-12 20:11:37.687: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-12 20:11:41.137: [INFO] CurrentProfilePath: D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_msedge\Default
+2026-10-12 20:11:41.137: [INFO] Profiles total count: 1
+2026-10-12 20:11:41.137: [INFO] Profile: name=Personal path=D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_msedge\Default lastActive=2026-10-12T20:10:07.762Z
+2026-10-12 20:11:41.137: [INFO] LastUsedProfileDir: D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_msedge\Default
+2026-10-12 20:11:41.137: [INFO] MostRecentlyActiveProfile: name=Personal path=D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_msedge\Default lastActive=2026-10-12T20:10:07.762Z
+2026-10-12 20:11:41.137: [INFO] VisibilityChanged: 0
+2026-10-12 20:11:41.175: [INFO] OnDoneLoading sync enabled: 0
+2026-10-12 20:11:41.175: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-12 20:11:41.175: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-12 20:11:41.175: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-12 20:13:33.339: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-12 20:14:40.997: [INFO] CurrentProfilePath: D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_msedge\Default
+2026-10-12 20:14:40.997: [INFO] Profiles total count: 1
+2026-10-12 20:14:40.997: [INFO] Profile: name=Personal path=D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_msedge\Default lastActive=2026-10-12T20:13:24.907Z
+2026-10-12 20:14:40.997: [INFO] LastUsedProfileDir: D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_msedge\Default
+2026-10-12 20:14:40.997: [INFO] MostRecentlyActiveProfile: name=Personal path=D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_msedge\Default lastActive=2026-10-12T20:13:24.907Z
+2026-10-12 20:14:40.997: [INFO] VisibilityChanged: 0
+2026-10-12 20:14:41.033: [INFO] OnDoneLoading sync enabled: 0
+2026-10-12 20:14:41.033: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-12 20:14:41.033: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-12 20:14:41.033: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-12 20:15:39.318: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-12 20:16:14.069: [INFO] CurrentProfilePath: D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_msedge\Default
+2026-10-12 20:16:14.069: [INFO] Profiles total count: 1
+2026-10-12 20:16:14.069: [INFO] Profile: name=Personal path=D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_msedge\Default lastActive=2026-10-12T20:15:05.410Z
+2026-10-12 20:16:14.069: [INFO] LastUsedProfileDir: D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_msedge\Default
+2026-10-12 20:16:14.069: [INFO] MostRecentlyActiveProfile: name=Personal path=D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_msedge\Default lastActive=2026-10-12T20:15:05.410Z
+2026-10-12 20:16:14.069: [INFO] VisibilityChanged: 0
+2026-10-12 20:16:14.106: [INFO] OnDoneLoading sync enabled: 0
+2026-10-12 20:16:14.106: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-10-12 20:16:14.106: [INFO] BookmarksLoadDropped droppedNodes=0
+2026-10-12 20:16:14.106: [INFO] BookmarksSnapshot Startup total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
+2026-10-12 20:16:41.769: [INFO] BookmarksSnapshot Shutdown total=0 bar=0 other=0 mobile=0 showBar=0 showBarNTP=1
