@@ -1,0 +1,4666 @@
+﻿.radioButtonListCheckout, .RadioButtonListTypeOfSearch {
+    position: relative;
+}
+
+    .radioButtonListCheckout label, .RadioButtonListTypeOfSearch label {
+        display: inline;
+        margin: -16px 16px 5px 17px;
+        vertical-align: middle;
+    }
+
+    .radioButtonListCheckout tr, .RadioButtonListTypeOfSearch tr {
+        text-align: left !important;
+        border-color: #ffffff !important;
+    }
+
+    .radioButtonListCheckout input[type="radio"], .RadioButtonListTypeOfSearch input[type="radio"] {
+        margin-bottom: 5px;
+    }
+
+@media (max-width: 941px)  {
+    .logininfo {
+        width: 185px !important;
+        padding-left: 0px !important;
+    }
+
+   
+}
+
+@media (min-width: 941px)  and (max-width: 1300px)  {
+    .logininfo {
+        width: 185px !important;
+        padding-left: 0px !important;
+    }
+
+   
+}
+
+
+.radioButtonList label {
+    display: inline;
+    margin-bottom: 5px;
+    margin-left: 11px;
+    margin-top: -16px;
+    vertical-align: middle;
+}
+
+.radioButtonList tr {
+    text-align: left !important;
+    border-color: #ffffff !important;
+}
+
+.zoom {
+    display: inline-block;
+    position: relative;
+}
+
+    .zoom:after {
+        content: '';
+        display: block;
+        width: 33px;
+        height: 33px;
+        position: absolute;
+        top: 0;
+        right: 0;
+        /*background: url(icon.png);*/
+    }
+
+    .zoom img {
+        display: block;
+    }
+
+        .zoom img::selection {
+            background-color: transparent;
+        }
+
+#ex2 img:hover {
+    cursor: url(grab.cur), default;
+}
+
+#ex2 img:active {
+    cursor: url(grabbed.cur), default;
+}
+
+.ButtonCartTopBar {
+    font-size: 10.5px;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    display: inline-block;
+}
+
+
+    .ButtonCartTopBar:hover, .ButtonCartTopBar:focus {
+        background-color: #e6e6e6 !important;
+    }
+
+
+.CheckBoxList {
+    margin-left: 10px;
+}
+
+    .CheckBoxList td {
+        padding: 9px 2px 1px !important;
+        width: 129px;
+        border-bottom: 1px dotted #dcdcdc;
+        margin-left: 10px;
+    }
+
+    .CheckBoxList label span {
+        color: #1e1e1e;
+        font-size: 18px;
+    }
+
+.order-list li {
+    border-top: 0px !important;
+}
+
+.FooterLink {
+    color: #555555;
+}
+
+.Subtitle {
+    color: #2a8d43;
+}
+
+.SearchResults {
+    color: #555555;
+    font-size: 17px;
+}
+
+.menuAux {
+    width: 242px;
+    height: 73px;
+    font-size: 19px !important;
+    text-transform: none !important;
+    margin-bottom: 15px;
+    margin-left: 22px;
+    line-height: 30px;
+}
+
+    .menuAux span {
+        margin-left: 10px;
+    }
+
+.side-holder span {
+    /*font-size: 23px;*/
+    font-size: 14px;
+}
+
+.content {
+    width: 850px;
+    height: 332px;
+}
+
+.Footer {
+    color: #2a8d43;
+    height: 58px;
+    margin-top: -77px;
+    font-size: 18px;
+}
+
+.icon-play {
+    color: #2a8d43;
+}
+
+
+.content-holder h3 {
+    color: #2da14b;
+    font-weight: bold;
+}
+
+.LabelSearchPublicationText {
+    font-weight: bold;
+    font-size: 20px;
+    color: #090909;
+}
+
+.LabelSearchDataLocal {
+    font-weight: bold;
+    font-size: 13px;
+    color: #090909;
+}
+
+.LabelSearchPublicationTextSubtitle {
+    font-weight: bold;
+    font-size: 13px;
+    color: #2da14b;
+}
+
+.LabelSearchPaperTitle {
+    color: #2da14b !important;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.LabelSearchPublicationTitle {
+    color: #2da14b !important;
+    font-size: 17.5px;
+    font-weight: bold;
+}
+
+
+.LabelSearchPublicationTitleBlack {
+    color: black !important;
+    font-size: 17.5px;
+    font-weight: bold;
+}
+
+.LabelCriteriaSearch {
+    color: black !important;
+    font-size: 17.5px;
+    font-weight: bold;
+}
+
+.LabelCriteriaSearchSubTopics {
+    /*color: #2da14b !important;*/
+    color: black !important;
+    /*font-size: 17.5px;*/
+    /*font-size: 15.5px;*/
+    font-size: 14px;
+}
+
+    .LabelCriteriaSearchSubTopics img {
+        Width: 19px !important;
+    }
+
+.LabelCriteriaSearchSubTopicsResults {
+    color: black !important;
+    /*font-size: 17.5px;*/
+    /*font-size: 15.5px;*/
+    font-size: 14px;
+}
+
+.searchP p {
+    margin-bottom: 15px !important;
+}
+
+.ProceedingDetails {
+    /*width: 595px !important;*/
+    /*height: 293px;*/
+}
+
+.ProceedingDetailsWithoutImage {
+    width: 595px !important;
+    height: 220px;
+}
+
+div.row {
+    zoom: 1;
+    overflow: hidden;
+}
+
+    div.row h5 {
+        font-size: 17px;
+        font-weight: bold;
+    }
+
+div.right-column,
+div.left-column {
+    padding-bottom: 1000em;
+    margin-bottom: -1000em;
+}
+
+div.right-column {
+    width: 48.5%;
+    float: right;
+}
+
+div.left-column {
+    width: 45%;
+    float: left;
+    margin-left: 28px;
+}
+
+div.rowBuyPublication {
+    zoom: 1;
+    overflow: hidden;
+}
+
+div.columm1BuyPublication,
+div.columm2BuyPublication, div.columm3BuyPublication {
+    padding-bottom: 1000em;
+    margin-bottom: -1000em;
+    text-align: center !important;
+}
+
+div.columm1BuyPublication {
+    width: 29%;
+    float: left;
+    margin-left: 1px;
+}
+
+div.columm2BuyPublication {
+    width: 33%;
+    float: left;
+}
+
+div.columm3BuyPublication {
+    width: 29%;
+    float: left;
+    margin-left: 1px;
+}
+
+.PublicationDetailTitle {
+    width: 100% !important;
+    /*width: 1143px !important;*/
+}
+
+.PublicationDetailOptions {
+    margin-right: 15px;
+}
+
+.CheckBoxContactShowPass span {
+    margin-left: 2px;
+}
+
+.CheckBoxContactShowPass label {
+    padding-left: 17px;
+    margin-top: -17px;
+}
+
+.CheckBoxInterests, .LabelTypeOfSearch {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+    .CheckBoxInterests label {
+        font-weight: bold;
+    }
+
+.CheckBoxInterestsHyperLink {
+    font-size: 14px !important;
+}
+
+.controls [class*="InterestsProfileOther"] {
+    width: 178px !important;
+}
+
+.PublicationsDetail {
+    font-weight: bold;
+    /*text-decoration: underline;*/
+}
+
+.PublicationsDetailBold {
+    font-weight: bold;
+    /*width: 633px;*/
+}
+
+.ProceedingsPageDetailBold {
+    font-weight: bold;
+    /*width: 600px;*/
+}
+
+.ProceedingsListBold {
+    font-weight: bold;
+    /*width: 584px;*/
+    width: 100%;
+}
+
+.PublicationsListBold {
+    font-weight: bold;
+    /*width: 633px;*/
+    width: 100%;
+}
+
+.PublicationsDetailNormal {
+    font-weight: normal !important;
+}
+
+.radioButtonListCart label {
+    display: inline;
+    margin: -16px 7px 5px 17px;
+    vertical-align: middle;
+}
+
+.radioButtonListCart input[type="radio"] {
+    margin-bottom: 5px;
+}
+
+.CartButton {
+    margin-top: 25px !important;
+}
+
+.searchFindIsbnIssn {
+    margin-left: 126px;
+    margin-top: -109px;
+    width: 56%;
+}
+
+    .searchFindIsbnIssn[disabled] {
+        background-color: #EEE !important;
+    }
+
+.searchFindDOI {
+    margin-left: 126px;
+    margin-top: -81px;
+    width: 56%;
+}
+
+    .searchFindDOI[disabled] {
+        background-color: #EEE !important;
+    }
+
+.DropDownListYearRangeFrom {
+    /*margin-left: 200px;
+    margin-top: -84px;
+    width: 78px;
+    height: 21px;*/
+    /*margin-left: 200px;
+    margin-top: -42px;*/
+    width: 78px;
+    height: 21px;
+}
+
+.DivSearchPublicationYear {
+    /*margin-bottom: -38px;*/
+    margin-bottom: -15px;
+}
+
+    .DivSearchPublicationYear input[type="text"] {
+        width: 167px !important;
+    }
+
+.searchInfoFrom {
+    /*margin-bottom: 24px;
+    padding-top: 6px;
+    margin-top: -66px;
+    margin-left: 163px;*/
+    margin-bottom: 24px;
+    padding-top: 6px;
+    margin-left: 163px;
+    margin-top: -26px;
+}
+
+.searchInfoTo {
+    /*margin-bottom: 22px;
+    padding-top: 26px;
+    margin-top: -71px;
+    margin-left: 286px;*/
+    margin-top: -70px;
+    margin-left: 286px;
+    padding-top: 26px;
+}
+
+.DropDownListYearRangeTo {
+    /*margin-left: 313px;
+    margin-top: -124px;
+    width: 78px;
+    height: 21px;*/
+    /*margin-left: 313px;
+    margin-top: -82px;*/
+    width: 78px;
+    height: 21px;
+}
+
+.controlsDropDownListYearRangeTo {
+    /*margin-bottom: -19px;
+    margin-left: -9px;*/
+    margin-bottom: -46px;
+    margin-left: -9px;
+}
+
+div.rowSearchPage {
+    zoom: 1;
+    /*overflow: hidden;*/
+    width: 800px;
+    margin-left: -30px;
+}
+
+    div.rowSearchPage h5 {
+        font-size: 17px;
+        font-weight: bold;
+    }
+
+div.right-columnSearchPage,
+div.left-columnSearchPage {
+    /*padding-bottom: 1000em;
+    margin-bottom: -1000em;*/
+}
+
+div.right-columnSearchPage {
+    width: 53.5%;
+    float: right;
+}
+
+div.left-columnSearchPage {
+    width: 100%;
+    float: left;
+    margin-left: 15px;
+}
+
+.SearchTextBox {
+    /*margin-left: 97px;
+    width: 306px;*/
+    /*width: 604px;*/
+    width: 600px;
+    color: #C7C7C7 !important;
+}
+
+.DropDownListSearchType {
+    margin-left: 46px;
+    margin-bottom: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    width: 178px !important;
+}
+
+.LabelSearchOptions {
+    /*margin-right: -21px;
+    padding-left: 28px;*/
+    margin-right: -33px;
+    padding-left: 14px;
+}
+
+.FirstCriterionDiv {
+    /*width: 761px;*/
+    /*margin-left: 17px;
+  
+    width: 99%;*/
+    margin-left: 55px;
+    width: 91%;
+}
+
+.cancelSearch {
+    margin-right: 99px;
+    width: 7px;
+}
+
+.SearchOptions {
+    /*width: 876px;*/
+    /*width: 776px;*/
+    width: 99%;
+}
+
+    .SearchOptions input[type="text"] {
+        width: 401px !important;
+    }
+
+.DropDownListAdvancedSearch {
+    /*width: 76px;
+    margin-right: -78px;
+    margin-top: -7px;
+    border: 1px solid rgba(0, 0, 0, 0.2);*/
+    /*width: 76px;*/
+    width: 52px;
+    margin-top: -10px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.buttonSearch {
+    margin-right: 10px;
+}
+
+.searchBar {
+    /*padding-left: 116px;*/
+    padding-left: 93px;
+    width: 350px;
+    margin-bottom: 65px;
+}
+
+.DivSearchTopics {
+    width: 773px !important;
+}
+
+.SearchTopicsTable {
+    width: 181px;
+    text-align: left;
+}
+
+div.rowSearchTopics {
+    zoom: 1;
+    overflow: hidden;
+}
+
+div.column1SearchTopics,
+div.left-column2SearchTopics, div.columm3SearchTopics {
+    padding-bottom: 1000em;
+    margin-bottom: -1000em;
+    text-align: center !important;
+}
+
+div.column1SearchTopics {
+    width: 29%;
+    float: left;
+    margin-left: 1px;
+}
+
+div.column2SearchTopics {
+    width: 33%;
+    float: left;
+}
+
+div.column3SearchTopics {
+    width: 29%;
+    float: left;
+    margin-left: 1px;
+}
+/**/
+.SearchRelatedPublications {
+    margin-top: 26px;
+}
+
+.buttonBorder {
+    border-top: 0px solid #efefef !important;
+    border-bottom: 2px solid #efefef !important;
+    padding: 6px 0px !important;
+}
+
+.buttonSearchResults {
+    text-transform: none !important;
+    font-size: 18px !important;
+    margin-left: 10px !important;
+    padding: 7px 42px !important;
+    float: none !important;
+    background: #dddddd !important;
+    color: #090909 !important;
+}
+
+    .buttonSearchResults:focus, .buttonSearchResults:hover {
+        background: #2da14b !important;
+    }
+
+.searchBarResults {
+    text-align: center;
+    margin-bottom: 12px;
+    margin-top: 20px;
+}
+
+.TextBoxSidebarSearchContext {
+    width: 71%;
+    min-width: 60% !important;
+    float: left;
+}
+
+.TextBoxSidebarSearchSpecificYear {
+    width: 71%;
+    min-width: 60% !important;
+    float: left;
+    max-width: 270px !important;
+}
+
+.DropDownListSearch {
+    margin-left: 50px;
+    margin-top: -47px;
+    width: 61px;
+    height: 23px;
+    color: black !important;
+    border: 1px solid rgba(0, 0, 0, 0.4) !important;
+}
+
+
+.DropDownNumberOfResults {
+    width: 50px !important;
+    height: 23px !important;
+    color: black !important;
+    border: 1px solid rgba(0, 0, 0, 0.4) !important;
+}
+
+
+.buttonSearchView {
+    margin-top: -39px;
+    font-weight: bold;
+}
+
+.buttonResetTopics {
+    font-weight: bold;
+    margin-top: -10px;
+}
+
+.buttonSearchGo {
+    min-width: 4px;
+    float: left !important;
+    font-weight: bold;
+}
+
+    .buttonSearchGo:focus, .buttonSearchGo:hover, .buttonSearchView:focus, .buttonSearchView:hover {
+        color: #D8D8D8;
+    }
+
+.buttonSearchContext {
+    min-width: 4px;
+    float: left !important;
+}
+
+.DivSearchSpecificYear {
+    min-width: 200px !important;
+    height: 40px;
+    max-width: 251px;
+}
+
+.DivSearchContext {
+    min-width: 200px !important;
+    height: 40px;
+    max-width: 251px;
+}
+/*Related Publications Search*/
+.bx-wrapper {
+    height: 332px;
+    max-width: 1170px !important;
+    text-align: center !important;
+}
+
+.bx-viewport {
+    height: 351px !important;
+}
+
+/*Advanced Search Proceedings*/
+
+.LabelProceedingTitle {
+    font-weight: bold;
+    text-decoration: underline;
+    color: #2a8d43;
+}
+
+.LabelProceedings {
+    text-decoration: underline;
+}
+
+    .LabelProceedings span {
+        font-weight: bold;
+    }
+
+.searchProceedings {
+    font-size: 18px;
+    margin-top: 15px !important;
+}
+
+    .searchProceedings p {
+        margin-bottom: 5px !important;
+    }
+
+.DivSearchProceedingsContent {
+    margin-left: 15px;
+}
+
+.SearchRefined {
+    font-size: 20px !important;
+}
+
+.SearchRefinedResults {
+    float: right;
+    font-size: 20px !important;
+}
+
+.DetailSearchOption {
+    font-weight: bold;
+    font-size: 19px !important;
+}
+
+.DetailSearchOptionName {
+    font-size: 19px !important;
+}
+
+.divDetailSearchOption {
+    margin-left: 212px;
+}
+
+.sizeSearch {
+    height: 88px !important;
+}
+
+.buttonSearchReset {
+    text-transform: none !important;
+    font-size: 18px !important;
+    margin-left: 10px !important;
+    padding: 7px 42px !important;
+    float: right !important;
+    background: #dddddd !important;
+    color: #090909 !important;
+}
+
+    .buttonSearchReset:focus, .buttonSearchReset:hover {
+        background: #2da14b !important;
+    }
+
+
+.buttonNumber {
+    background: #dddddd !important;
+    padding: 4px 14px;
+    color: #090909 !important;
+    border: 0;
+    text-transform: uppercase;
+    font-size: 16px !important;
+}
+
+.buttonLetters {
+    background: #dddddd !important;
+    font-size: 16px;
+    padding: 0px 9px;
+    color: #2da14b !important;
+}
+
+.buttonLettersD {
+    background: #dddddd !important;
+    font-size: 16px !important;
+    padding: 0px 9px !important;
+    color: #090909 !important;
+}
+
+.BrowserEngineeringProfession {
+    text-align: center;
+    background: #dddddd !important;
+}
+
+.ProceddingsSortResults {
+    background: #2da14b !important;
+    padding: 10px;
+    font-size: 21px !important;
+    font-weight: bold;
+}
+
+.imageProceedingsSearch {
+    float: right;
+    /*margin-top: -195px;*/
+    /*margin-top: -222px;
+    margin-right: 59px;*/
+    height: 221px !important;
+    width: 163px !important;
+}
+
+.buttoonSeeInside {
+    margin-right: 64px;
+}
+
+.LabelProceedingsTitle {
+    color: #2da14b;
+    font-size: 21px !important;
+    font-weight: bold;
+}
+
+.accordion {
+    /*width: 869px !important;*/
+}
+
+.searchMenu {
+    /*height: 87px;*/
+    height: 183px;
+    /*background-color: #2da14b;*/
+    background: url("../BookStore/images/Homepage/MainSearch/Search_box_06.png") repeat-x scroll center center;
+    background-size: 631px 200px;
+    background-repeat: no-repeat;
+    text-align: left;
+    padding-top: 16px;
+    padding-left: 24px;
+    border-radius: 6px;
+    /*margin-left: 10px;*/
+    /*max-width: 822px;
+    min-width: 550px;*/
+    max-width: 608px;
+    min-width: 510px;
+}
+
+.LabelSearchMenu {
+    font-size: 15px !important;
+    color: white !important;
+    font-weight: bold;
+}
+
+.TextBoxSearchMenu {
+    width: 479px;
+}
+
+.buttonSearchMenu {
+    position: absolute;
+    margin-left: -30px;
+    background-color: #fff !important;
+    height: 22px;
+}
+
+.searchMenu [class*="icon-search"] {
+    color: #2da14b !important;
+}
+
+.buttonAdvancedSearchMenu {
+    margin-right: 151px;
+    font-style: italic;
+    color: white !important;
+}
+
+    .buttonAdvancedSearchMenu:focus, .buttonAdvancedSearchMenu:hover {
+        color: #fff !important;
+    }
+
+.LabelSearchRepeater {
+    font-weight: bold;
+}
+
+.aSearchProceedings {
+    font-style: normal !important;
+    color: #555555 !important;
+}
+
+    .aSearchProceedings:focus, .aSearchProceedings:hover {
+        font-style: normal !important;
+        color: #2da14b !important;
+    }
+
+.RepeaterPapersMargins {
+    margin-bottom: 11px;
+}
+
+.AuthorsPapers {
+    font-weight: bold;
+    font-size: 20px;
+    color: #090909;
+}
+
+.buttonsAccordionSearch {
+    width: 1093px !important;
+    /*margin-top: -45px !important;*/
+}
+
+.SearchResultsPage {
+    width: 1142px !important;
+}
+
+.buttonsAccordionPaper {
+    width: 1084px !important;
+}
+
+.LabelAuthorEditor {
+    font-size: 14px !important;
+    line-height: 20px !important;
+    color: #555555 !important;
+}
+
+.scrollBarAuthor {
+    overflow-y: scroll !important;
+    height: 415px !important;
+}
+
+.scrollBarTopics {
+    overflow-x: scroll !important;
+    width: 252px !important;
+}
+
+.TopicsRow {
+    width: 341px !important;
+}
+/*.scrollBarAuthor::-webkit-scrollbar {
+        width: 10px !important;
+        height: 10px !important;
+    }
+
+    .scrollBarAuthor::-webkit-scrollbar-track {
+        background-color: rgba(113,112,107,0.1) !important;
+        -webkit-border-radius: 5px !important;
+    }
+
+    .scrollBarAuthor::-webkit-scrollbar-thumb:vertical {
+        background-color: rgba(0,0,0,.2) !important;
+        -webkit-border-radius: 6px !important;
+    }
+
+        .scrollBarAuthor::-webkit-scrollbar-thumb:vertical:hover,
+        .scrollBarAuthor::-webkit-scrollbar-thumb:horizontal:hover {
+            background: #2da14b !important;
+        }
+
+    .scrollBarAuthor::-webkit-scrollbar-thumb:horizontal {
+        background-color: rgba(0,0,0,.3) !important;
+        -webkit-border-radius: 6px !important;
+    }*/
+
+
+.searchBarActive {
+    text-align: center !important;
+}
+
+    .searchBarActive > .active > a,
+    .searchBarActive > .active > a:hover,
+    .searchBarActive > .active > a:focus {
+        color: #000;
+        outline: none;
+        background-color: #ffffff;
+        border: 1px solid #dcdcdc;
+        border-top-color: transparent !important;
+        border-bottom: 2px solid #2da14b !important;
+        border-right: 2px solid #2da14b !important;
+        border-left: 2px solid #2da14b !important;
+        cursor: default;
+    }
+
+    .searchBarActive li {
+        width: 175px !important;
+    }
+
+.SearchResultsAffiliations {
+    width: 1086px !important;
+}
+
+.PublicationImage {
+    height: 500px !important;
+    width: 367px !important;
+}
+
+.teste > div {
+    height: 513px !important;
+}
+
+    .teste > div > div {
+        height: 504px !important;
+    }
+
+#ContentPlaceHolder1_SignUpPage_UpdatePanel1 {
+}
+
+    #ContentPlaceHolder1_SignUpPage_UpdatePanel1 > table > tbody > tr > td > input {
+        border: solid 1px rgba(000, 000, 000, 0.2) !important;
+    }
+
+.tableSignUpPage {
+    background-color: transparent;
+}
+
+.textBoxSignUpPage {
+    width: 400px;
+}
+
+.titleBoxSignUpPage {
+    width: 200px;
+}
+
+.textBoxLoginPage {
+    width: 400px;
+}
+
+
+    .textBoxLoginPage input[type="text"] {
+        width: 274px;
+    }
+
+    .textBoxLoginPage input[type="password"] {
+        width: 274px;
+    }
+
+
+.MyAccountDetailsPassword {
+    width: 274px;
+}
+
+.titleBoxLoginPage {
+    width: 100px;
+}
+
+.normalbutton {
+    float: none !important;
+}
+
+#ContentPlaceHolder1_LoginPage_LoginArea_Login > table > tbody > tr > td > table > tbody > tr > td > input {
+    border: solid 1px rgba(000, 000, 000, 0.2) !important;
+}
+
+#ContentPlaceHolder1_SignUpPage_UpdatePanel1 {
+}
+
+    #ContentPlaceHolder1_SignUpPage_UpdatePanel1 > table > tbody > tr > td > input {
+        border: solid 1px rgba(000, 000, 000, 0.2) !important;
+    }
+
+input[type="text"] {
+    border: 1px solid rgba(0, 0, 0, 0.4);
+    background-color: #ffffff;
+    /*color: #c7c7c7;*/
+    /*width: 274px;*/
+}
+
+    input[type="text"]:focus {
+        border: 1px solid rgba(0, 0, 0, 0.4);
+        background-color: #ffffff;
+        color: black !important;
+    }
+
+input[type="password"] {
+    border: 1px solid rgba(000, 000, 000, 0.2);
+    background-color: #ffffff !important;
+}
+
+input:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0px 1000px white inset;
+    border: 1px solid rgba(000, 000, 000, 0.2) !important;
+}
+
+.dropdown-menu li {
+    display: list-item !important;
+}
+
+.internalSlider {
+    background-color: #2da14b;
+    color: white;
+    width: 388px;
+    height: 327px;
+    position: absolute;
+    opacity: 0.8;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.internalSecondSlider {
+    width: 388px;
+    height: 327px;
+    color: white;
+    position: absolute;
+    vertical-align: middle;
+}
+
+.internalLabelSlider {
+    font-size: 68px;
+    vertical-align: middle;
+    height: 90px;
+    line-height: 272px;
+}
+
+.internalImgButtonSlider {
+    width: 1170px !important;
+}
+
+.sliderTitleBox {
+    width: 1170px !important;
+}
+
+#slideshow {
+    margin: 50px auto;
+    position: relative;
+    width: 240px;
+    height: 240px;
+    padding: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+}
+
+    #slideshow > div {
+        position: absolute;
+        top: 10px;
+        left: 10px;
+        right: 10px;
+        bottom: 10px;
+    }
+
+.sliderDiv {
+    background-color: #2da14b;
+    color: white;
+    width: 319px;
+    height: 250px;
+    position: absolute;
+    opacity: 0.8;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.TopBar {
+    /*width: 100%;*/
+    /*width: 1200px !important;*/
+    /*min-width:120px !important; 
+    max-width:1000px !important;*/
+}
+
+.headerLabel {
+    float: left;
+    margin-left: 2.12766%;
+    margin-top: -21px;
+}
+
+.homepageTopContent {
+    margin-bottom: -21px;
+}
+
+.homepageSlider {
+    display: inline-block !important;
+    position: relative;
+    top: 18px;
+}
+
+.masterpageMenu {
+    margin-right: auto !important;
+    margin-left: auto !important;
+    width: 1170px !important;
+}
+
+.masterpageNavbar {
+    width: 1136px;
+}
+
+.ProceedingIndexPaperTitle {
+    width: 92%;
+    float: left;
+}
+
+.PaperPages {
+    width: 8%;
+    float: left;
+}
+
+.PaperDoi {
+    width: 20%;
+    float: right;
+}
+
+.filtersContext {
+    width: 402px !important;
+    display: inline-block;
+}
+
+.filtersSort {
+    width: 227px;
+    border: 1px solid rgba(0, 0, 0, 0.4) !important;
+    margin-top: -10px;
+    height: 29px;
+}
+
+.SortLabel {
+    margin-left: 11px;
+}
+
+.sortDropdown {
+    display: inline-block;
+    margin-left: 9px;
+    margin-top: 7px;
+}
+
+.ViewCoAuthorsNetwork {
+    font-weight: bold;
+    font-size: 24px;
+    float: right;
+}
+
+.paperDownloadArea {
+    width: 671px;
+    float: right;
+    margin-top: 70px;
+    margin-right: 66px;
+}
+
+.paperUserInfo {
+    width: 497px;
+    margin-top: 11px;
+    float: right;
+}
+
+.AuthorsTopicsPanel {
+    width: 100% !important;
+}
+
+.filtersContextPaper {
+    width: 293px !important;
+    display: inline-block;
+}
+
+.filtersContextSearch {
+    width: 275px !important;
+    display: inline-block;
+}
+
+.filtersContextAffAuthorsSearch {
+    width: 360px !important;
+    display: inline-block;
+}
+
+.sortPapersLabel {
+    margin-left: 9px;
+}
+
+.sortDropdownPaper {
+    margin-left: 9px !important;
+}
+
+.SmallMenu {
+    display: none;
+}
+
+
+
+@media (max-width: 914px) {
+    .SmallMenu {
+        display: inline;
+    }
+
+    .navbar-inner {
+        display: none;
+    }
+}
+
+
+@media (max-width: 636px) {
+    .RadToolTipInfo {
+        position: absolute !important;
+    }
+
+    .ProceedingsIndexDoi {
+        float: none !important;
+    }
+
+    .homePageSidebar {
+        margin-left: 27px !important;
+    }
+
+    .topicsDiv {
+        width: 256px !important;
+    }
+
+    .TopicsSmallLenght {
+        margin-left: 42px !important;
+        /*width: 58% !important;*/
+        width: 56% !important;
+    }
+
+    .TopicsVerySmall {
+        margin-left: 51px !important;
+        /*width: 50% !important;*/
+        width: 48% !important;
+    }
+
+    .TopicsVerySmall3 {
+        margin-left: 26px !important;
+        /*width: 72% !important;*/
+        width: 70% !important;
+    }
+
+    .topicDivLabel {
+        width: 196px !important;
+        margin-left: 18px !important;
+    }
+
+    .TopicsVerySmall2 {
+        margin-left: 41px !important;
+        /*width: 58% !important;*/
+        width: 55% !important;
+    }
+
+    .topicsDiv2 a {
+        top: 13px !important;
+    }
+
+    .logoImage {
+        margin-left: 9px !important;
+    }
+
+    .topicColumns {
+        /*width:80.468% !important;
+          *width:80.468% !important;*/
+        width: 81.468% !important;
+        *width: 81.468% !important;
+    }
+
+    .homepageContent .topicColumns {
+        margin-left: 31px !important;
+    }
+
+    .UserTypesInfo, .IpLimitDownloadsArea {
+        width: 62% !important;
+    }
+
+    .paperUserInfo {
+        width: 58% !important;
+    }
+
+    .SmallMenu {
+         display: inline;
+    }
+
+    .navbar-inner {
+        display: none;
+    }
+
+    .buttonRemoveFilters {
+        margin-top: 0px !important;
+        float: none !important;
+    }
+
+    .contextBlock {
+        width: 100% !important;
+    }
+
+    .SortLabel, .sortDropdown {
+        margin-left: 0px;
+    }
+
+    .contextBlock .filtersContext {
+        width: 257px !important;
+    }
+
+    .contextPaperBlock {
+        width: 84% !important;
+    }
+
+        .contextPaperBlock .filtersContextPaper {
+            width: 293px !important;
+        }
+
+    .filtersContextSearch {
+        width: 275px !important;
+    }
+
+    .filtersContextAffAuthorsSearch {
+        width: 360px !important;
+    }
+
+    .contextFieldBlock {
+        width: 35% !important;
+    }
+
+    .contextFielSearchBlock {
+        width: 40% !important;
+    }
+
+    .contextFieldProceedingsBlock {
+        width: 35% !important;
+    }
+
+    .ViewCoAuthorsNetwork {
+        font-size: 18px;
+        float: none !important;
+    }
+
+    .masterpageSecondHeader {
+        width: 650px !important;
+    }
+
+    .myAccountMembership {
+        float: none !important;
+        margin-right: 0px !important;
+    }
+
+    .paperDownloadArea {
+        float: none !important;
+        margin-right: 0px !important;
+        width: 564px !important;
+    }
+
+    .paperUserInfo {
+        width: 391px !important;
+    }
+
+
+    .myAccountPage .container {
+        width: 601px !important;
+    }
+    /*.span6 {
+        width: 250px;
+    }*/
+
+    /*.footer-fluid {
+        width: 352px;
+    }*/
+
+    /*.row-fluid .span6 {
+        width: 92%;
+        *width: 92%;
+    }*/
+
+    .row-fluid [class*="span"] {
+        margin-bottom: 4.128%;
+    }
+
+    .masterpageTop {
+        width: 650px !important;
+    }
+
+    /*.row-fluid .footer-fluid {
+        width: 50%;
+        *width: 50%;
+    }*/
+
+    /*.row-fluid .span8 {
+        width: 58.746%;
+        *width: 58.746%;
+    }*/
+
+    .headerLabel {
+        margin-left: 10.128%;
+        /*width: 67%;*/
+    }
+
+    .container .myAccountPage {
+        width: 601px !important;
+    }
+
+    .myAccount .container {
+        width: 601px !important;
+    }
+
+    .homepage .container {
+        width: 650px !important;
+    }
+
+    .publicationsPage .span6 {
+        width: 87%;
+        *width: 87%;
+    }
+
+    .homepageContent .span9 {
+        width: 46.468%;
+        *width: 46.468%;
+    }
+
+    .coAuthorsPage .span9 {
+        width: 89.468%;
+        *width: 89.468%;
+    }
+
+    .myAccountPage .span9 {
+        width: 74.468%;
+        *width: 74.468%;
+    }
+
+    .filterPages .span9 {
+        width: 72.468% !important;
+        *width: 72.468% !important;
+    }
+
+    .searchMenu {
+        background: transparent url("../BookStore/images/Homepage/MainSearch/Search_box_06.png") no-repeat scroll center center / 521px 183px;
+        width: 580px;
+        padding-top: 0px;
+        padding-left: 0px;
+        top: -10px !important;
+    }
+
+        .searchMenu .searchTextbox {
+            width: 461px;
+            margin-left: 54px;
+        }
+
+    .homepageTopContent {
+        margin-bottom: 0px;
+    }
+
+    .homepageSlider {
+        position: initial;
+        margin-left: 30px;
+        display: none !important;
+    }
+
+    .RadMenuMasterPage ul {
+        width: 650px !important;
+    }
+
+    .masterpageMenu, .masterpageSecondHeader, .masterpageNavbar {
+        width: 650px !important;
+    }
+
+    .masterpageFooterLinks {
+        width: 99% !important;
+        margin-left: 8px;
+    }
+
+    .rotatatorLeftRightBack {
+        display: none;
+    }
+    /*.topicsContent {
+        margin-left: 29px !important;
+    }*/
+}
+
+@media (min-width: 637px) and (max-width: 768px) {
+    /*.span6 {
+        width: 250px;
+    }*/
+
+    /*.footer-fluid {
+        width: 352px;
+    }*/
+
+    /*.row-fluid .span6 {
+        width: 92%;
+        *width: 92%;
+    }*/
+    .RadToolTipInfo {
+        position: absolute !important;
+    }
+
+    .ProceedingsIndexDoi {
+        float: none !important;
+    }
+
+    .topicsDiv {
+        width: 256px !important;
+    }
+
+    .TopicsSmallLenght {
+        margin-left: 42px !important;
+        /*width: 58% !important;*/
+        width: 56% !important;
+    }
+
+    .TopicsVerySmall {
+        margin-left: 51px !important;
+        /*width: 50% !important;*/
+        width: 48% !important;
+    }
+
+    .TopicsVerySmall3 {
+        margin-left: 26px !important;
+        /*width: 72% !important;*/
+        width: 70% !important;
+    }
+
+    .topicDivLabel {
+        width: 196px !important;
+        margin-left: 18px !important;
+    }
+
+    .TopicsVerySmall2 {
+        margin-left: 41px !important;
+        /*width: 58% !important;*/
+        width: 55% !important;
+    }
+
+    .topicsDiv2 a {
+        top: 13px !important;
+    }
+
+    .logoImage {
+        margin-left: 9px !important;
+    }
+
+    .ViewCoAuthorsNetwork {
+        font-size: 18px;
+        float: none !important;
+    }
+
+    .myAccountMembership {
+        float: none !important;
+        margin-right: 0px !important;
+    }
+
+    .row-fluid [class*="span"] {
+        margin-bottom: 4.128%;
+    }
+
+    .masterpageTop {
+        width: 100%;
+    }
+
+    .topicColumns {
+        /*width:93.468% !important;
+          *width:93.468% !important;*/
+        width: 94.468% !important;
+        *width: 94.468% !important;
+        min-width: 528px;
+    }
+
+    .homepage .topicColumns {
+        margin-left: 29px !important;
+    }
+
+    .coAuthorsPage .span9 {
+        width: 99.468%;
+        *width: 99.468%;
+    }
+
+    /*.row-fluid .footer-fluid {
+        width: 50%;
+        *width: 50%;
+    }*/
+
+    /*.row-fluid .span8 {
+        width: 58.746%;
+        *width: 58.746%;
+    }*/
+    .ProceedingIndexPaperTitle {
+        width: 85%;
+        float: left;
+    }
+
+    .PaperPages {
+        width: 15%;
+        float: left;
+    }
+
+    .PaperDoi {
+        width: 17%;
+        float: none;
+    }
+
+    .headerLabel {
+        margin-left: 10.128%;
+        /*width: 67%;*/
+    }
+
+    .container .homepageContent {
+        width: 85%;
+    }
+
+    .container .coAuthorsPage {
+        width: 85%;
+    }
+
+    .myAccountPage .span9 {
+        /*width: 96.468%;
+        *width: 96.468%;*/
+        width: 76.468%;
+        *width: 76.468%;
+    }
+
+    .filterPages .span9 {
+        width: 63.468%;
+        *width: 63.468%;
+    }
+
+    .buttonRemoveFilters {
+        margin-top: 0px !important;
+        float: none !important;
+    }
+
+    .homepage .container {
+        width: 95%;
+    }
+
+    .myAccount .container {
+        width: 95%;
+    }
+
+    .publicationsPage .span6 {
+        width: 97%;
+        *width: 97%;
+    }
+
+    .homepageContent {
+        width: 63.468%;
+        *width: 63.468%;
+    }
+
+    .coAuthorsPage {
+        width: 63.468%;
+        *width: 63.468%;
+    }
+
+
+
+    .searchMenu {
+        background: transparent url("../BookStore/images/Homepage/MainSearch/Search_box_06.png") no-repeat scroll center center / 521px 183px;
+        width: 580px;
+        padding-top: 0px;
+        padding-left: 0px;
+        top: -10px !important;
+    }
+
+        .searchMenu .searchTextbox {
+            width: 461px;
+            margin-left: 54px;
+        }
+
+    .homepageTopContent {
+        margin-bottom: 0px;
+    }
+
+    .homepageSlider {
+        position: initial;
+        margin-left: 30px;
+        display: none !important;
+    }
+
+    .RadMenuMasterPage ul {
+        width: auto !important;
+    }
+
+    .masterpageMenu, .masterpageSecondHeader, .masterpageNavbar {
+        width: 100% !important;
+    }
+
+    .masterpageFooterLinks {
+        width: 99% !important;
+        margin-left: 8px;
+    }
+
+    .filterPages .rightContent {
+        width: 176px !important;
+    }
+
+    .contextBlock {
+        display: initial !important;
+        width: 100% !important;
+    }
+
+        .contextBlock .filtersContext {
+            width: 257px !important;
+        }
+
+    .contextPaperBlock {
+        width: 94% !important;
+    }
+
+        .contextPaperBlock .filtersContextPaper {
+            width: 293px !important;
+        }
+
+    .filtersContextSearch {
+        width: 275px !important;
+    }
+
+    .filtersContextAffAuthorsSearch {
+        width: 274px !important;
+    }
+
+    .contextFieldBlock {
+        width: 44% !important;
+    }
+
+    .contextFielSearchBlock {
+        width: 50% !important;
+    }
+
+    .contextFieldProceedingsBlock {
+        width: 44% !important;
+    }
+
+
+    .SortLabel, .sortDropdown {
+        margin-left: 0px;
+    }
+
+    .rotatatorLeftRightBack {
+        display: none;
+    }
+
+    .topicsContent {
+        /*margin-left: 29px !important;*/
+    }
+
+    .homePageSidebar {
+        margin-left: 27px !important;
+    }
+}
+
+@media (min-width: 941px) and (max-width: 979px) {
+    .filtersSort {
+        width: 227px !important;
+    }
+
+    .SortLabel {
+        margin-left: 57px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 979px) {
+    /*.span6 {
+        width: 352px;
+    }*/
+
+    /*.span8 {
+        width: 476px;
+    }*/
+
+    /*.footer-fluid {
+        width: 352px;
+    }*/
+    .ProceedingsIndexDoi {
+        float: none !important;
+    }
+
+    .homePageSidebar {
+        margin-left: 27px !important;
+    }
+
+    .topicsDiv {
+        width: 256px !important;
+    }
+
+    .TopicsSmallLenght {
+        margin-left: 42px !important;
+        /*width: 58% !important;*/
+        width: 56% !important;
+    }
+
+    .TopicsVerySmall {
+        margin-left: 51px !important;
+        /*width: 50% !important;*/
+        width: 48% !important;
+    }
+
+    .TopicsVerySmall3 {
+        margin-left: 26px !important;
+        /*width: 72% !important;*/
+        width: 70% !important;
+    }
+
+    .topicDivLabel {
+        width: 196px !important;
+        margin-left: 18px !important;
+    }
+
+    .TopicsVerySmall2 {
+        margin-left: 41px !important;
+        /*width: 58% !important;*/
+        width: 55% !important;
+    }
+
+    .topicsDiv2 a {
+        top: 13px !important;
+    }
+
+    .topicsContent {
+        margin-left: 29px !important;
+    }
+
+    .logoImage {
+        margin-left: 9px !important;
+    }
+
+    .buttonRemoveFilters {
+        margin-top: 0px !important;
+        float: none !important;
+    }
+
+    .ViewCoAuthorsNetwork {
+        font-size: 18px;
+    }
+
+    .myAccountPage .span9 {
+        width: 98.468%;
+        *width: 98.468%;
+    }
+
+    .myAccountPage .leftSideBarMyAccount {
+        width: 75.468%;
+        *width: 75.468%;
+    }
+
+    .myAccountMembership {
+        float: none !important;
+        margin-right: 0px !important;
+    }
+
+    .row-fluid [class*="span"] {
+        margin-bottom: 3.128%;
+    }
+
+    /*.row-fluid .span6 {
+        width: 71%;
+        *width: 71%;
+    }*/
+
+    /*.span8 {
+        width: 770px;
+    }*/
+
+    /*.row-fluid .span8 {
+        width: 59.746%;
+        *width: 59.746%;
+    }*/
+
+    /*.row-fluid .footer-fluid {
+        width: 70%;
+        *width: 70%;
+    }*/
+
+    .filtersContext {
+        width: 237px !important;
+    }
+
+    .filtersSort {
+        width: 227px;
+    }
+
+    .SortLabel {
+        margin-left: 69px;
+    }
+
+    .PaperDoi {
+        width: 17%;
+        float: none;
+    }
+
+    .homepageContent .span9 {
+        width: 66.468%;
+        *width: 66.468%;
+        /*min-width: 674px;*/
+    }
+
+    .topicColumns {
+        width: 100.468% !important;
+        *width: 100.468%!important;
+    }
+
+    .coAuthorsPage .span9 {
+        width: 99.468%;
+        *width: 99.468%;
+    }
+
+    .filterPages .span9 {
+        width: 73.468% !important;
+        *width: 73.468% !important;
+    }
+
+    .container .homepageContent {
+        width: 90%;
+    }
+
+    .container .coAuthorsPage {
+        width: 100%;
+    }
+
+    .publicationsPage .span6 {
+        width: 97%;
+        *width: 97%;
+    }
+
+    .homepage .container {
+        width: 90%;
+    }
+
+    .myAccount .container {
+        width: 90%;
+    }
+
+    .RadMenuMasterPage ul {
+        width: 97% !important;
+    }
+
+    .masterpageMenu, .masterpageSecondHeader, .masterpageNavbar {
+        width: 100% !important;
+    }
+
+    .masterpageFooterLinks {
+        width: 99% !important;
+        margin-left: 8px;
+    }
+
+    .masterpageTop {
+        width: 100%;
+    }
+
+    .searchMenu {
+        background: transparent url("../BookStore/images/Homepage/MainSearch/Search_box_06.png") no-repeat scroll center center / 521px 183px;
+        width: 580px;
+        padding-top: 0px;
+        padding-left: 0px;
+        top: -10px !important;
+    }
+
+        .searchMenu .searchTextbox {
+            width: 461px;
+            margin-left: 54px;
+        }
+
+
+
+    .homepageSlider {
+        position: initial;
+        margin-left: 30px;
+        display: none !important;
+    }
+
+    .homepageTopContent {
+        margin-bottom: 0px;
+    }
+
+    .contextBlock {
+        display: initial !important;
+        width: 100% !important;
+    }
+
+        .contextBlock .filtersContext {
+            width: 385px !important;
+        }
+
+    .contextPaperBlock {
+        width: 72% !important;
+        max-width: 311px;
+    }
+
+        .contextPaperBlock .filtersContextPaper {
+            width: 293px !important;
+        }
+
+    .filtersContextSearch {
+        width: 275px !important;
+    }
+
+    .filtersContextAffAuthorsSearch {
+        width: 360px !important;
+    }
+
+    .contextFieldBlock {
+        width: 33% !important;
+    }
+
+    .contextFielSearchBlock {
+        width: 40% !important;
+    }
+
+
+    .contextFieldProceedingsBlock {
+        width: 33% !important;
+    }
+
+
+    .SortLabel, .sortDropdown, .sortPapersLabel {
+        margin-left: 0px;
+    }
+
+    .sortDropdownPaper {
+        margin-left: 0px !important;
+    }
+
+    .rotatatorLeftRightBack {
+        display: none;
+    }
+}
+
+
+@media (min-width: 979px) and (max-width: 1199px) {
+    /*.span6 {
+        width: 400px;
+    }*/
+
+    /*.footer-fluid {
+        width: 352px;
+    }*/
+
+    /*.row-fluid .span6 {
+        width: 99%;
+        *width: 99%;
+    }*/
+
+    .TopicsSmallLenght {
+        width: 71% !important;
+    }
+
+    .TopicsVerySmall {
+        width: 59% !important;
+    }
+
+    .TopicsVerySmall3 {
+        width: 70% !important;
+    }
+
+    .topicDivLabel {
+        width: 184px !important;
+        margin-left: 0px !important;
+    }
+
+    .TopicsVerySmall2 {
+        width: 70% !important;
+    }
+
+    .topicColumns {
+        min-width: 670px;
+    }
+
+    .topicsContent {
+        margin-left: 29px !important;
+    }
+
+    .logoImage {
+        margin-left: 9px !important;
+    }
+
+    .buttonRemoveFilters {
+        margin-top: 0px !important;
+        float: none !important;
+    }
+
+    .myAccountMembership {
+        display: inline-block;
+        float: right;
+        font-size: 18px;
+        margin-right: 0px !important;
+    }
+
+    .myAccountPage .span9 {
+        width: 87.468%;
+        *width: 87.468%;
+    }
+
+    .myAccountPage .leftSideBarMyAccount {
+        width: 74.468%;
+        *width: 74.468%;
+    }
+
+    .publicationDetailsInfo {
+        width: 57% !important;
+        min-width: 0% !important;
+    }
+
+    .rotatatorLeftRightBack {
+        display: none;
+    }
+
+    .masterpageTop {
+        width: 100%;
+    }
+
+    /*.row-fluid .span8 {
+        width: 64.812%;
+        *width: 64.812%;
+    }*/
+
+    /*.row-fluid .footer-fluid {
+        width: 86%;
+        *width: 86%;
+    }*/
+
+    .container .homepageContent {
+        /*width: 970px;*/
+        /*width: 100%;*/
+        width: 99%;
+        margin-left: 5px;
+    }
+
+    .container .coAuthorsPage {
+        /*width: 970px;*/
+        width: 100%;
+    }
+
+    .homepage .container {
+        width: 100%;
+    }
+
+    .myAccount .container {
+        width: 100%;
+    }
+
+    .publicationsPage .span6 {
+        width: 65%;
+        *width: 65%;
+    }
+
+    .homepageContent .span9 {
+        width: 66.468%;
+        *width: 66.468%;
+    }
+
+    .coAuthorsPage .span9 {
+        width: 89.468%;
+        *width: 89.468%;
+    }
+
+    .filterPages .span9 {
+        width: 74.468% !important;
+        *width: 74.468%!important;
+    }
+
+    .RadMenuMasterPage ul {
+        width: 97% !important;
+    }
+
+    .masterpageMenu, .masterpageSecondHeader, .masterpageNavbar {
+        width: 100% !important;
+    }
+
+    .masterpageFooterLinks {
+        width: 99% !important;
+        margin-left: 8px;
+    }
+
+    .searchMenu {
+        background: transparent url("../BookStore/images/Homepage/MainSearch/Search_box_06.png") no-repeat scroll center center / 521px 183px;
+        width: 580px;
+        padding-top: 0px;
+        padding-left: 0px;
+    }
+
+        .searchMenu .searchTextbox {
+            width: 461px;
+            margin-left: 54px;
+        }
+
+    .HomePageRotator {
+        width: 357px !important;
+        height: 174px !important;
+    }
+
+        .HomePageRotator .rrRelativeWrapper {
+            width: 357px !important;
+            height: 178px !important;
+        }
+
+
+    .contextBlock {
+        width: 60% !important;
+        max-width: 438px;
+    }
+
+        .contextBlock .filtersContext {
+            width: 368px !important;
+        }
+
+    .contextPaperBlock {
+        width: 43% !important;
+        max-width: 312px;
+    }
+
+        .contextPaperBlock .filtersContextPaper {
+            width: 293px !important;
+        }
+
+    .filtersContextSearch {
+        width: 275px !important;
+    }
+
+    .filtersContextAffAuthorsSearch {
+        width: 355px !important;
+    }
+
+    .contextFieldBlock {
+        width: 23% !important;
+    }
+
+    .contextFielSearchBlock {
+        width: 25% !important;
+    }
+
+    .contextFieldProceedingsBlock {
+        width: 23% !important;
+    }
+
+    .SortLabel, .sortDropdown {
+        margin-left: 0px;
+    }
+
+    .sortBlock {
+        width: 27% !important;
+        max-width: 226px;
+    }
+}
+
+@media (min-width: 800px) and (max-width:920px) {
+
+
+
+    .paperDownloadArea {
+        /*float: none !important;
+        margin-right: 0px !important;
+        width: 94% !important;*/
+        margin-right: 0px !important;
+        width: 99% !important;
+    }
+
+    .UserTypesInfo, .IpLimitDownloadsArea {
+        width: 67% !important;
+    }
+
+    .paperUserInfo {
+        width: 68% !important;
+    }
+}
+
+@media (min-width: 600px) and (max-width:799px) {
+    .paperDownloadArea {
+        float: left !important;
+        margin-right: 0px !important;
+        width: 98% !important;
+        margin-bottom: 41px;
+    }
+
+    .UserTypesInfo, .IpLimitDownloadsArea {
+        width: 62% !important;
+    }
+
+    .paperUserInfo {
+        width: 58% !important;
+    }
+}
+
+@media (min-width: 1200px) {
+
+
+    /*.span6 {
+        width: 570px;
+    }*/
+
+    /*.footer-fluid {
+        width: 352px;
+    }*/
+
+    /*.row-fluid .span6 {
+        width: 97%;
+        *width: 97%;
+    }*/
+
+    /*.span8 {
+        width: 770px;
+    }
+
+    .row-fluid .span8 {
+        width: 62.812%;
+        *width: 62.812%;
+    }*/
+
+    /*.row-fluid .footer-fluid {
+        width: 97%;
+        *width: 97%;
+    }*/
+
+    .container .homepageContent {
+        width: 1170px !important;
+    }
+
+    .container .coAuthorsPage {
+        width: 1170px !important;
+    }
+
+
+    .publicationsPage .span6 {
+        width: 70%;
+        *width: 70%;
+    }
+}
+
+@media (min-width: 1023px) and (max-width: 1182px) {
+    .AdvancedSearchTextBox {
+        width: 364px !important;
+    }
+
+    .SearchOptions input[type="text"] {
+        width: 364px !important;
+    }
+
+    .DropDownListSearchType {
+        width: 59% !important;
+        max-width: 178px !important;
+    }
+
+    .deleteButtonAdvancedSearch {
+        margin-left: 4px !important;
+    }
+}
+
+@media (min-width: 1161px) and (max-width: 1182px) {
+
+    .advSearchCategory {
+        width: 249px !important;
+    }
+}
+
+@media (min-width: 1020px) and (max-width: 1160px) {
+    .advSearchCategory {
+        width: 223px !important;
+    }
+
+    .LabelSearchOptions {
+        padding-left: 3px !important;
+    }
+}
+
+@media (min-width: 859px) and (max-width: 1022px) {
+    .DropDownListSearchType {
+        margin-left: 43px !important;
+    }
+
+    .advSearchCategory {
+        width: 63% !important;
+    }
+
+    .LabelSearchOptions {
+        padding-left: 3px !important;
+    }
+
+    .advSearchOptions {
+        margin-left: 56px !important;
+    }
+}
+
+@media (min-width: 785px) and (max-width: 858px) {
+    .advSearchCategory {
+        width: 80% !important;
+        min-width: 289px;
+    }
+
+    .SearchOptions input[type="text"] {
+        width: 367px !important;
+    }
+
+    .AdvancedSearchTextBox {
+        width: 367px !important;
+    }
+
+    .LabelSearchOptions {
+        padding-left: 3px !important;
+    }
+
+    .advSearchOptions {
+        margin-left: 56px !important;
+    }
+}
+
+@media (min-width: 738px) and (max-width: 784px) {
+    .SearchOptions input[type="text"] {
+        width: 358px !important;
+    }
+
+    .AdvancedSearchTextBox {
+        width: 358px !important;
+    }
+
+    .LabelSearchOptions {
+        padding-left: 3px !important;
+    }
+
+    .advSearchCategory {
+        width: 71% !important;
+        min-width: 289px;
+    }
+
+    .advSearchOptions {
+        margin-left: 56px !important;
+    }
+}
+
+@media (max-width: 737px) {
+    .SearchOptions input[type="text"] {
+        width: 82% !important;
+        min-width: 294px;
+        max-width: 255px;
+    }
+
+    .AdvancedSearchTextBox {
+        width: 82% !important;
+        min-width: 294px;
+        max-width: 255px;
+    }
+
+    .advSearchCategory {
+        width: 93% !important;
+    }
+
+    .searchBar {
+        padding-left: 10px !important;
+    }
+
+    .advSearchOptions {
+        margin-left: 56px !important;
+    }
+
+    .LabelSearchOptions {
+        padding-left: 3px !important;
+    }
+}
+
+.advSearchCategory {
+    display: inline-block;
+    width: 41%;
+    max-width: 283px;
+}
+
+.publicationDetailsInfo {
+    max-height: 607px;
+    min-height: 500px;
+    max-width: 710px !important;
+    min-width: 60.7179%;
+}
+
+.contextBlock {
+    display: inline-block;
+    width: 53%;
+}
+
+.contextPaperBlock {
+    display: inline-block;
+    width: 35.5%;
+}
+
+.sortBlock {
+    display: inline-block;
+    width: 32%;
+    margin-bottom: 5px;
+}
+
+.sortPaperBlock {
+    display: inline-block;
+    width: 24%;
+    margin-bottom: 5px;
+    max-width: 205px;
+}
+
+.sortSearchBlock {
+    display: inline-block;
+    width: 72%;
+    margin-bottom: 5px;
+    max-width: 239px;
+}
+
+
+.contextFielSearchBlock {
+    display: inline-block;
+    width: 21%;
+    max-width: 169px;
+}
+
+.contextFieldBlock {
+    display: inline-block;
+    width: 19%;
+    max-width: 165px;
+}
+
+.contextFieldProceedingsBlock {
+    display: inline-block;
+    width: 15%;
+    max-width: 132px;
+}
+
+.filtersPaperSort {
+    width: 195px;
+    border: 1px solid rgba(0, 0, 0, 0.4) !important;
+    margin-top: -10px;
+    height: 29px;
+}
+
+.TopBarRight {
+    text-align: right;
+}
+
+.HeaderText {
+    font-size: 30px;
+    font-style: italic;
+    font-weight: bold;
+    /*position: relative;
+    top: 42px;
+    left: -40px;*/
+    color: black;
+}
+
+.btnTopLogin {
+    line-height: 44px !important;
+}
+
+.topSocialBar {
+    margin-left: 11px !important;
+    margin-top: 5px !important;
+}
+
+.SearchButtonImage {
+    background: url("images/Homepage/HeaderSearch/Search_Litle_06.png") no-repeat !important;
+    position: relative;
+    /*left: -28px;
+    top: 7px;*/
+    left: -18px;
+    top: 14px;
+    width: 27px !important;
+    padding: 0px !important;
+    /*background-repeat: no-repeat;
+    color: white !important;*/
+}
+
+.SearchButtonImageSideBar {
+    background: url("images/lupa_034.png") no-repeat !important;
+    position: relative;
+    left: -27px;
+    top: -2px;
+    padding-right: 27px;
+    border: 0px;
+}
+
+.SearchTextBoxSideBar {
+    height: 15px;
+    width: 196px;
+    margin-top: 7px;
+    max-width: 200px;
+    margin-left: 0px;
+}
+
+.SearchTextBoxHeaderPage {
+    /*height: 15px !important;
+    width: 217px !important;
+    margin-top: 7px !important;
+    max-width: 220px!important;
+    margin-left: 86px !important;*/
+    height: 15px !important;
+    margin-top: 7px !important;
+    max-width: 283px !important;
+    /*margin-left: 37px !important;*/
+    margin-left: 46px !important;
+    width: 279px !important;
+}
+
+.HyperLinkSearch {
+    font-size: 24px;
+    padding-left: 12px;
+    color: white;
+}
+
+    .HyperLinkSearch:focus, .HyperLinkSearch:hover {
+        color: black;
+        /*color: #FFFFFF;*/
+        text-decoration: none;
+        cursor: pointer;
+    }
+
+.SearchMainButtonImage {
+    background: url("images/lupa_034.png") no-repeat white !important;
+    padding: 0px 13px 3px 10px;
+    position: relative;
+    top: -5px;
+    left: 25px;
+    border: none;
+}
+
+.SearchMainImage {
+    height: 44px;
+    /*width: 369px;*/
+    width: 371px;
+    background-size: contain;
+    /*position: relative;
+    top: -37px;
+    right: -366px;*/
+    float: right;
+    background-image: url("images/Homepage/HeaderSearch/Search_Bar_443x46.png");
+    background-repeat: no-repeat;
+    background-color: transparent;
+    border-bottom-style: none;
+    border-width: 0px;
+}
+
+.buttonAdvancedSearchTopMenu {
+    float: right;
+    color: black !important;
+    font-weight: bold;
+    position: relative;
+    /* background-image: none !important; */
+    top: -40px;
+    left: -38px;
+}
+
+.testingSelectedTopics {
+    font-size: 12px !important;
+    white-space: inherit !important;
+}
+
+.topicList {
+    position: relative !important;
+    left: 26px !important;
+}
+
+.leftSideBar {
+    float: right !important;
+    margin-right: -1px !important;
+}
+
+.leftSideBarMyAccount {
+    float: right !important;
+    margin-right: -18px !important;
+}
+
+.rightContent {
+    margin-left: 1px !important;
+    width: 24.5% !important;
+}
+
+.pdfDownloadImg {
+    width: 20px;
+    height: 20px;
+    opacity: 1 !important;
+    position: relative;
+    bottom: 2px;
+}
+
+.deleteButtonAdvancedSearch {
+    background: none repeat scroll 0% 0% #2da14b;
+    padding: 4px 14px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #FFF;
+    border: 0px none;
+    text-transform: uppercase;
+    margin-bottom: 9px;
+    margin-left: 26px;
+}
+
+    .deleteButtonAdvancedSearch:focus, .deleteButtonAdvancedSearch:hover {
+        color: #000;
+    }
+
+
+#img_left {
+    position: absolute;
+}
+
+.homePageRotatorButtons {
+    position: absolute !important;
+    top: -75px !important;
+}
+
+.pagesNumberColor a {
+    color: #000 !important;
+}
+
+.sideBarTopicList {
+    font-size: 11px !important;
+}
+
+.RotatorBorderColor {
+    /*border: 1px solid lightgray;*/
+}
+
+
+
+.topicsRowDiv {
+    height: 363px;
+}
+
+.topicLabel {
+    /*background-color: #ebe9e9;*/
+    color: #58585b;
+    width: 347px;
+    height: 54px;
+    /*background: url("images/BrowseRightArrow.png") no-repeat 95% 46% #ebe9e9 !important;*/
+    background: no-repeat scroll 95% 46% #EEF2EE !important;
+    display: inline-block;
+    margin-bottom: 8px;
+    margin-right: 6px;
+    border-radius: 6px;
+}
+
+    .topicLabel a {
+        position: relative;
+        top: 3px;
+        left: 9px;
+        color: #58585b;
+    }
+
+    .topicLabel span {
+        position: relative;
+        top: 3px;
+        left: 9px;
+        color: #58585b;
+    }
+
+.topicAdvAuthorsLabel {
+    color: #58585b;
+    /*width: 222px;
+    height: 54px;*/
+    width: 414px;
+    /*width: 426px;*/
+    height: 29px;
+    background: no-repeat scroll 95% 46% #EEF2EE !important;
+    display: inline-block;
+    margin-bottom: 8px;
+    margin-right: 6px;
+    border-radius: 6px;
+}
+
+    .topicAdvAuthorsLabel a {
+        position: relative;
+        top: 3px;
+        left: 9px;
+        color: #58585b;
+    }
+
+    .topicAdvAuthorsLabel span {
+        position: relative;
+        top: 3px;
+        left: 9px;
+        color: #58585b;
+    }
+
+
+
+
+.topicSmallFilterLabel {
+    /*background-color: #ebe9e9;*/
+    color: #58585b;
+    width: 222px;
+    height: 31px;
+    background: url("images/BrowseRightArrow.png") no-repeat 95% 46% #ebe9e9 !important;
+    display: inline-block;
+    margin-bottom: 8px;
+    margin-right: 6px;
+}
+
+    .topicSmallFilterLabel a {
+        position: relative;
+        top: -5px;
+        left: 9px;
+        color: #58585b;
+    }
+
+    .topicSmallFilterLabel span {
+        position: relative;
+        top: -3px;
+        left: 9px;
+        color: #58585b;
+    }
+
+.topicHomepage {
+    color: #58585b;
+    width: 222px;
+    height: 68px;
+    /*background: url("images/BrowseRightArrow.png") no-repeat 95% 46% #ebe9e9 !important;*/
+    background: no-repeat 95% 46% #ebe9e9 !important;
+    display: inline-flex;
+    display: -webkit-inline-box;
+    margin-bottom: 8px;
+    margin-right: 6px;
+    border-radius: 6px;
+}
+
+    .topicHomepage a {
+        position: relative;
+        top: -2px;
+        left: 9px;
+        color: #58585b;
+    }
+
+    .topicHomepage span {
+        position: relative;
+        top: -2px;
+        left: 9px;
+        color: #58585b;
+    }
+
+
+.firstRow {
+    width: 248px;
+}
+
+.secondRow {
+    width: 239px;
+    position: relative;
+    top: -267px;
+    left: 263px;
+}
+
+.thirdRow {
+    width: 245px;
+    position: relative;
+    top: -573px;
+    left: 536px;
+}
+
+.secondRowTopic {
+    position: relative;
+    top: -211px;
+    left: 250px;
+}
+
+.thirdRowTopic {
+    position: relative;
+    top: -511px;
+    left: 503px;
+}
+
+.topicsPath {
+    font-weight: bold;
+    font-size: 23px;
+    margin-right: 6px;
+}
+
+.topicsPathChild {
+    margin-right: 6px;
+}
+
+.TopicsTable {
+    color: #000 !important;
+    border: 1px solid rgba(0, 0, 0, 0.4) !important;
+}
+
+.RadGridFilters label {
+    display: inline-block !important;
+    margin-left: 10px !important;
+    position: relative !important;
+    top: 2px !important;
+    font-size: 13px !important;
+    line-height: 0px !important;
+}
+
+
+
+.topicsCheckBox label {
+    font-size: 11px !important;
+    display: inline !important;
+    position: relative !important;
+    left: 7px !important;
+}
+
+.topicSeparator {
+    font-weight: bold;
+}
+
+.buttonSearchTopic {
+    background-color: #2da14b;
+    color: white;
+    padding: 3px 7px 7px 0px;
+    font-style: normal !important;
+}
+
+    .buttonSearchTopic i {
+        padding-left: 3px;
+        margin-left: 5px;
+        font-style: normal !important;
+    }
+
+    .buttonSearchTopic:focus, .buttonSearchTopic:hover {
+        color: black;
+        font-style: normal !important;
+    }
+
+
+.searchTextbox {
+    /*min-width: 400px !important;
+    max-width: 451px !important;
+    margin-left: 204px;*/
+    /*width: 600px !important;*/
+    width: 562px;
+    color: #C7C7C7 !important;
+}
+
+.searchButton {
+    background: #2da14b!important;
+    margin-right: 206px;
+    padding-bottom: 6px !important;
+}
+
+    .searchButton:focus, searchButton:hover {
+        color: black !important;
+    }
+
+.searchButtonAffPage {
+    margin-right: 167px;
+    padding-bottom: 6px !important;
+}
+
+    .searchButtonAffPage:focus, searchButtonAffPage:hover {
+        color: black !important;
+    }
+
+.lastTopicSmallFilter {
+    color: #58585b;
+    width: 306px;
+    height: 31px;
+    background: no-repeat scroll 95% 46% #EEF2EE !important;
+    display: inline-block;
+    margin-bottom: 0px;
+    margin-right: 6px;
+    font-weight: bold;
+}
+
+    .lastTopicSmallFilter a {
+        position: relative;
+        top: -5px;
+        left: 9px;
+        color: #58585b;
+    }
+
+    .lastTopicSmallFilter span {
+        position: relative;
+        top: -5px;
+        left: 9px;
+        color: #58585b;
+    }
+
+
+
+.lastTopic {
+    color: #58585b;
+    /*width: 340px;*/
+    /*height: 31px;*/
+    /*height: 54px;*/
+    /*width: 426px;*/
+    width: 442px;
+    height: 29px;
+    background: no-repeat scroll 95% 46% #EEF2EE !important;
+    display: inline-block;
+    margin-bottom: 8px;
+    margin-right: 6px;
+    font-weight: bold;
+    border-radius: 6px;
+    /*border-color: #2da14b;
+    border-style: solid;*/
+}
+
+    .lastTopic a {
+        position: relative;
+        /*top: 3px;*/
+        top: 7px;
+        left: 9px;
+        color: #58585b;
+    }
+
+    .lastTopic span {
+        position: relative;
+        top: 3px;
+        left: 9px;
+        color: #58585b;
+    }
+
+
+.lastSubtopicTopic {
+    color: #58585b;
+    /*width: 222px;
+ 
+    height: 54px;*/
+    width: 401px;
+    /*width: 426px;*/
+    height: 29px;
+    background: no-repeat scroll 95% 46% #EEF2EE !important;
+    display: inline-block;
+    margin-bottom: 8px;
+    margin-right: 6px;
+    font-weight: bold;
+    border-radius: 6px;
+    /*border-color: #2da14b;
+    border-style: solid;*/
+}
+
+.lastTlastSubtopicTopicopic a {
+    position: relative;
+    /*top: 3px;*/
+    top: 7px;
+    left: 9px;
+    color: #58585b;
+}
+
+.lastSubtopicTopic span {
+    position: relative;
+    top: 3px;
+    left: 9px;
+    color: #58585b;
+}
+
+.deleteTopic {
+    background: none repeat scroll 0% 0% #D80000;
+    padding: 0px 5px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #FFF;
+    border: 0px none;
+    text-transform: uppercase;
+    /*margin-bottom: 23px;
+    margin-left: -9px;*/
+    margin-bottom: 4px;
+    margin-left: -10px;
+}
+
+    .deleteTopic:focus, .deleteTopic:hover {
+        color: #000;
+    }
+
+
+.topicLabelAffPage {
+    /*background-color: #ebe9e9;*/
+    color: #58585b;
+    width: 248px;
+    height: 31px;
+    background: url("images/BrowseRightArrow.png") no-repeat 95% 46% #ebe9e9 !important;
+    display: inline-block;
+    margin-bottom: 8px;
+    margin-right: 6px;
+}
+
+    .topicLabelAffPage a {
+        position: relative;
+        top: -5px;
+        left: 9px;
+        color: #58585b;
+    }
+
+    .topicLabelAffPage span {
+        position: relative;
+        top: -5px;
+        left: 9px;
+        color: #58585b;
+    }
+
+.lastTopicAffPage {
+    color: #58585b;
+    width: 248px;
+    height: 31px;
+    background: no-repeat scroll 95% 46% #EEF2EE !important;
+    display: inline-block;
+    margin-bottom: 8px;
+    margin-right: 6px;
+    border-color: #2da14b;
+    border-style: solid;
+}
+
+    .lastTopicAffPage a {
+        position: relative;
+        top: -5px;
+        left: 9px;
+        color: #58585b;
+    }
+
+    .lastTopicAffPage span {
+        position: relative;
+        top: -5px;
+        left: 9px;
+        color: #58585b;
+    }
+
+.buttonContextEvent {
+    position: relative;
+    top: -40px;
+    right: -4px;
+    padding-bottom: 6px !important;
+}
+
+.AdvancedSearchTextBox {
+    width: 402px;
+}
+
+.searchButtonFilterByContext {
+    margin-right: 166px;
+    padding-bottom: 6px !important;
+}
+
+.topSearchTextbox {
+    /*padding-right: 18px !important;*/
+    padding-right: 9px !important;
+}
+
+.NumberOfPapersExceeded {
+    color: red;
+    margin-bottom: 1px;
+}
+
+.PdfImageDownloadButton:disabled:hover, .PdfImageDownloadButton:disabled:focus {
+    text-decoration: none;
+}
+
+/*#ContentPlaceHolder1_MyAccountPage_MyAccountChangeDetails_MyAccountPersonalDetails_accountPanel > ul > li > div > div > input {
+    background-color : black !important;*/
+
+/*}*/
+
+.menuAccount {
+    width: 500px !important;
+}
+
+.myAccountMembership {
+    display: inline-block;
+    float: right;
+    font-size: 18px;
+    margin-right: 168px;
+}
+
+.AccountRightMenu {
+    /*width: 250px;*/
+}
+
+.book-i-captionProceeding {
+    padding: /*15px*/ 15px 407px 15px 15px !important;
+    margin-bottom: /*50px*/ 20px !important;
+}
+
+.searchCriteriaTabs {
+    /*padding-left: 17px;*/
+    padding-top: 13px;
+}
+
+
+
+.advancedSearchPage {
+    width: 70% !important;
+}
+
+.saveSearchTextBox {
+    width: 69% !important;
+    /*width: 205px;*/
+}
+
+.saveSearchDiv {
+    /*height: 44px !important;*/
+    height: 50px !important;
+    margin-bottom: 73px !important;
+}
+
+.saveSearchBoxArea {
+    margin-bottom: 5px !important;
+    min-height: 50px !important;
+    max-height: 100px !important;
+}
+
+.saveSearchBoxAreaScroll {
+    overflow-y: scroll;
+}
+
+.labelErrorSaveSearch {
+    color: red;
+}
+
+
+.telerikFiltersRadGrid {
+    min-width: 107px !important;
+    max-width: 259px !important;
+    width: auto !important;
+}
+
+.telerikRadGridMaster {
+    /*width: 250px !important;*/
+    min-width: 212px !important;
+    max-width: 250px !important;
+    border-color: #fcfcfc !important;
+}
+
+    .telerikRadGridMaster tbody > tr > td {
+        border-color: #fcfcfc !important;
+        border-style: inherit !important;
+    }
+
+    .telerikRadGridMaster thead > tr > th {
+        border-bottom: 0px !important;
+        background: #fcfcfc 0 no-repeat !important;
+        padding: 0px !important;
+    }
+
+    .telerikRadGridMaster thead > tr > td {
+        border-bottom: 0px !important;
+        background: #fcfcfc 0 no-repeat !important;
+    }
+
+.telerikFilters, .rgNoRecords {
+    background-color: #fcfcfc !important;
+}
+
+
+
+.telerikFiltersAlternating {
+    background-color: #fcfcfc !important;
+}
+
+.telerikFiltersNormal {
+    background-color: #fcfcfc !important;
+}
+
+.pageSidebar {
+    /*display: none;*/
+    background-color: #FCFCFC !important;
+}
+/*.rgPager {
+    display: none;
+}*/
+
+.popUpSignUpForDownload {
+    font-size: 17px;
+}
+
+/*.downloadButtonImageCss {
+    background: url(../../App_Themes/BookStore/images/pdf_icon_large.png);
+    background-position: 0 0;
+    width: 100px;
+    height: 22px;
+}*/
+
+.titleCoAuthors {
+    border: 1px solid #E5E5E5;
+}
+
+.coAuthorsDetails {
+    padding: 0px 15px 4px !important;
+}
+
+.searchTabs li > a {
+    font-size: 17px !important;
+}
+
+.radWindowPopUpRegister {
+    font-size: 15px !important;
+}
+
+.LabelTopicsSearch {
+    position: relative;
+    top: -7px;
+    /*left: 84px;*/
+}
+
+.deleteAuthor {
+    background: url(../../App_Themes/BookStore/images/DeleteButtonRed.png) no-repeat;
+    padding: 0px 5px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #FFF;
+    border: 0px none;
+    text-transform: uppercase;
+    /*margin-bottom: 0px;
+    margin-left: -2px;*/
+    margin-bottom: -11px;
+    margin-left: -10px;
+}
+
+.TextFiltersSeparator {
+    color: #58585b;
+}
+
+.DownloadButton {
+    background: url(../../App_Themes/BookStore/images/button_scitepressDark.png) no-repeat;
+    /*width: 163px;*/
+    height: 80px;
+    margin-left: 20px;
+    margin-top: 11px;
+    margin-bottom: -14px;
+    background-size: 144px 80px;
+}
+
+
+.ImageDownloadButton {
+    /*width: 18px;*/
+    width: 33px;
+    /*margin-left: 13px;*/
+    margin-left: 7px;
+    margin-top: 21px;
+}
+
+.DownloadButtonFirstText {
+    color: white;
+    /*margin-left: 9px;*/
+    margin-left: 2px;
+    padding-top: 8px;
+    font-size: 21px;
+    position: relative;
+    /*top: 13px;*/
+    top: 10px;
+}
+
+.DownloadButtonSecondText {
+    color: #FFF;
+    /*margin-left: 38px;*/
+    margin-left: 41px;
+    padding-top: 8px;
+    font-size: 18px;
+    position: relative;
+    /*top: -4px;*/
+    top: -12px;
+}
+
+.informationLabel {
+    cursor: pointer;
+}
+
+.captchaDiv {
+    /*margin-top: 19px;
+    margin-left: 14px;
+    margin-bottom: -29px;*/
+    margin-top: 33px;
+    margin-left: 14px;
+    /*margin-bottom: -29px;*/
+    margin-bottom: -76px;
+}
+
+    .captchaDiv span {
+        color: red;
+        margin-left: 13px;
+    }
+
+
+.bibtextButton {
+    background-image: none !important;
+}
+
+    .bibtextButton input {
+        background: url(../../App_Themes/BookStore/images/bibtex.png) no-repeat !important;
+        background-size: 80px 60px;
+    }
+
+.citationsPanel {
+    width: 381px;
+    margin-top: -41px;
+    float: left;
+    /*position: relative;*/
+    position: relative;
+}
+
+
+.RadMenu_Silk a.rmLink.rmRootLink:hover, a.rmLink.rmRootLink:focus, .rmRootLink.rmSelected {
+    border-top: 4px solid #2da14b !important;
+    background: Transparent !important;
+    border-left-style: none !important;
+    border-left-color: #2da14b !important;
+    border-left-width: medium;
+    border-right-style: none !important;
+    border-right-color: #2da14b !important;
+    border-right-width: medium;
+    border-bottom-style: none !important;
+    border-bottom-color: #2da14b !important;
+    border-bottom-width: medium;
+}
+
+.RadMenu_Silk a.rmFocused:hover, a.rmFocused:focus {
+    border: #2da14b !important;
+    /*background: Transparent !important;*/
+}
+
+
+.RadMenu_Silk .rmRootLink.rmFocused {
+    color: #2da14b !important;
+    border-top: 4px solid #2da14b !important;
+    /*background: Transparent !important;*/
+}
+
+.RadMenu_Silk .rmRootLink:focus, .rmRootLink:hover {
+    color: #2da14b !important;
+    border-top: 4px solid #2da14b !important;
+    /*background: Transparent !important;*/
+}
+
+.rmMultiGroup > li > a:hover, .rmMultiGroup > li > a:focus {
+    background: -moz-linear-gradient(center top, #2da14b 0px, #227938 100%) repeat-x scroll 0px 0px #227938 !important;
+    background: -webkit-gradient(linear, center top, center bottom, from(#2da14b), to(#227938)) !important;
+    background: linear-gradient( to bottom, #2da14b, #227938) !important;
+    border: #2da14b !important;
+    color: white !important;
+}
+
+.RadMenu_Silk .rmRootLink.rmExpanded {
+    color: #2da14b !important;
+    border-top: 4px solid #2da14b !important;
+}
+
+.rmGroup.rmLink.rmFocused {
+    background: -moz-linear-gradient(center top, #2da14b 0px, #227938 100%) repeat-x scroll 0px 0px #227938 !important;
+    background: -webkit-gradient(linear, center top, center bottom, from(#2da14b), to(#227938)) !important;
+    background: linear-gradient( to bottom, #2da14b, #227938) !important;
+    border: #2da14b !important;
+    border-top: 4px solid black !important;
+}
+
+.RadMenu_Silk .rmSlide.rmLink:focus, .rmSlide.rmLink:hover {
+    background: -moz-linear-gradient(center top, #2da14b 0px, #227938 100%) repeat-x scroll 0px 0px #227938 !important;
+    background: -webkit-gradient(linear, center top, center bottom, from(#2da14b), to(#227938)) !important;
+    background: linear-gradient( to bottom, #2da14b, #227938) !important;
+    color: white !important;
+}
+
+.RadMenu_Silk .rmGroup.rmLink.rmFocused {
+    color: white !important;
+    background: -moz-linear-gradient(center top, #2da14b 0px, #227938 100%) repeat-x scroll 0px 0px #227938 !important;
+    background: -webkit-gradient(linear, center top, center bottom, from(#2da14b), to(#227938)) !important;
+    background: linear-gradient( to bottom, #2da14b, #227938) !important;
+}
+
+
+.RadMenu_Silk .rmRootGroup {
+    background: Transparent !important;
+    border-color: Transparent;
+}
+
+.RadMenu_Silk .rmMultiColumn {
+    padding-bottom: 30px !important;
+    padding-top: 19px !important;
+}
+
+.radMenuCategoryFocused {
+    color: #555 !important;
+    font-weight: bold;
+    background: Transparent !important;
+    cursor: default;
+}
+
+.rmLink.radMenuCategory {
+    color: #555 !important;
+    font-weight: bold;
+    background: Transparent !important;
+    cursor: default;
+}
+
+    .rmLink.radMenuCategory:focus, .rmLink.radMenuCategory:hover, .rmLink.radMenuCategoryFocused:focus, .rmLink.radMenuCategoryFocused:hover {
+        color: #555 !important;
+        background: Transparent !important;
+        cursor: default;
+    }
+
+
+.rcRefreshImage {
+    margin-top: -70px !important;
+}
+
+.captchaTextbox {
+    margin-top: 20px !important;
+    width: 132px !important;
+    margin-left: 137px;
+}
+
+.captchaTextboxlabel {
+    /*margin-top: -57px;
+    margin-bottom: 55px;
+    margin-left: 22px;*/
+    /*cursor: initial;
+    margin-top: -57px;
+    margin-bottom: 55px;
+    width: 449px;*/
+    cursor: initial;
+    margin-top: -82px;
+    margin-bottom: 122px;
+    /*width: 278px;*/
+    width: 209px;
+    margin-left: 138px;
+}
+
+.RadTabStrip_Silk .rtsLevel1 .rtsSelected, .RadTabStrip_Silk .rtsLevel1 .rtsSelected:hover {
+    /*background: -moz-linear-gradient(center top, #2da14b 0px, #227938 100%) repeat-x scroll 0px 0px #227938 !important;
+    background: -webkit-gradient(linear, center top, center bottom, from(#2da14b), to(#227938)) !important;
+    background: linear-gradient( to bottom, #2da14b, #227938) !important;*/
+    background: #2da14b repeat-x scroll 0px 0px !important;
+}
+
+.RadTabStrip_Silk .rtsLevel1 {
+    background: #DCDCDC !important;
+}
+
+.RadTabContent {
+    margin-left: 6px !important;
+    margin-top: 4px !important;
+}
+
+.RadButton_Default.rbSkinnedButton, .RadButton_Default .rbDecorated {
+    background-image: none !important;
+    font-size: 14px !important;
+    line-height: 20px !important;
+    color: #2DA14B !important;
+    font-weight: bold !important;
+    font-family: Calibri,Helvetica,Arial,sans-serif !important;
+}
+
+.SelectTopicsRadButton {
+    width: 1px !important;
+    margin-top: 12px !important;
+    margin-left: -7px !important;
+}
+
+    .SelectTopicsRadButton input[type="submit"]:hover, .SelectTopicsRadButton input[type="submit"]:focus {
+        color: #2da14b !important;
+    }
+
+
+
+
+
+.SelectTopics {
+    background: -moz-linear-gradient(center top, #2da14b 0px, #227938 100%) repeat-x scroll 0px 0px #227938 !important;
+    background: -webkit-gradient(linear, center top, center bottom, from(#2da14b), to(#227938)) !important;
+    background: linear-gradient( to bottom, #2da14b, #227938) !important;
+    color: white !important;
+    margin-right: 29px;
+    float: right;
+}
+
+    .SelectTopics input {
+        color: white !important;
+    }
+
+.RadDropDownList_Default {
+    /*margin-left: -135px !important;
+    margin-top: -13px !important;
+    width: 110px !important;*/
+    margin-left: -130px !important;
+    margin-top: 8px !important;
+    width: 110px !important;
+}
+
+.pagination ul > .active > a, .pagination ul > .active > span {
+    color: #000 !important;
+    cursor: default;
+    font-weight: bold !important;
+}
+
+.blog-footer .pagination a {
+    color: #2da14b !important;
+}
+
+.PaginationMiddleButtons {
+    background-color: #ffffff !important;
+}
+
+.PaginationActivePage span {
+    font-weight: bold !important;
+}
+
+
+.ImageMenu {
+    width: 100px;
+    display: inline-block;
+    text-align: center;
+    margin-top: 0px !important;
+}
+
+.menuOptionBold {
+    /*font-weight: bold;*/
+    margin-bottom: 1px;
+    vertical-align: top;
+    margin-left: 5px;
+    /*font-size: 15px !important;*/
+    font-size: 14px !important;
+    display: inline-block;
+}
+
+
+.menuSubOption {
+    vertical-align: top;
+    margin-left: 5px;
+    font-size: 13px;
+}
+
+.liSubOption {
+    margin-top: -15px;
+    margin-left: -16px;
+}
+
+.itemContent {
+    /*width: 780px;*/
+    width: 735px;
+    min-width: 250px;
+    height: auto;
+    /*padding-top: 15px;*/
+    vertical-align: top;
+    margin-top: -33px;
+}
+
+.menuIconOption {
+    /*margin-left: -50px;*/
+    vertical-align: central;
+    margin-bottom: -5px;
+}
+
+.menuTopics {
+    margin-left: 33px;
+    margin-top: 6px;
+}
+
+.topicsRadToolTip {
+    cursor: pointer;
+    background: url(../../App_Themes/BookStore/images/TopicsTreeGray.png) no-repeat !important;
+    background-position: left;
+    padding-bottom: 28px;
+    /*padding-left: 72px;
+    padding-top: 12px;
+    margin-bottom: 24px;*/
+    padding-left: 72px;
+    margin-bottom: -19px;
+}
+
+    .topicsRadToolTip:hover, .topicsRadToolTip:focus {
+        background: url(../../App_Themes/BookStore/images/TopicsTreeGreen.png) no-repeat !important;
+        color: #2da14b !important;
+    }
+
+
+
+.categoriesRadToolTip {
+    cursor: pointer;
+    background: url(../../App_Themes/BookStore/images/TopicsTreeGreenSmall.png) no-repeat !important;
+    background-position: left;
+    padding-bottom: 4px;
+    padding-left: 43px;
+    padding-top: 2px;
+    color: #2da14b !important;
+    /*margin-left: 89px;*/
+    margin-left: 8px;
+}
+
+    .categoriesRadToolTip:hover, .categoriesRadToolTip:focus {
+        background: url(../../App_Themes/BookStore/images/TopicsTreeGraySmall.png) no-repeat !important;
+        color: #555 !important;
+    }
+
+    .categoriesRadToolTip .rbDecorated:hover, .categoriesRadToolTip .rbDecorated:focus {
+        color: #555 !important;
+    }
+
+.fieldRadToolTip {
+    cursor: pointer;
+    background: url(../../App_Themes/BookStore/images/FieldGrid-Green-Small.png) no-repeat !important;
+    background-position: left;
+    padding-bottom: 4px;
+    padding-left: 43px;
+    padding-top: 2px;
+    color: #2da14b !important;
+    margin-left: 89px;
+}
+
+    .fieldRadToolTip:hover, .fieldRadToolTip:focus {
+        background: url(../../App_Themes/BookStore/images/FieldGrid-Gray-Small.png) no-repeat !important;
+        color: #555 !important;
+    }
+
+.ForewordRadButtond .rbDecorated {
+    color: #2da14b !important;
+}
+
+
+.QuickAbstract {
+    background: none no-repeat scroll 95% 46% #EEF2EE !important;
+}
+
+
+.AbstractDetails {
+    padding: 0px 0px 1px !important;
+}
+
+.NotesTooltip {
+    color: #58585b !important;
+}
+
+.ProceedingsIndexPages {
+    float: right;
+}
+
+
+.CategoryTitleTopicsFilter {
+    color: #227938 !important;
+    font-weight: bold !important;
+}
+
+.YearsRangeFilter {
+    height: 43px !important;
+}
+
+
+.ProceedingsForewordWindow > rwWindowContent {
+    padding: 7px 14px !important;
+}
+
+.CitationsLinks {
+    text-decoration: none !important;
+}
+
+
+.FooterLinks li a {
+    color: #58585b !important;
+}
+
+#prepage {
+    display: block;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    vertical-align: middle;
+    z-index: 100;
+    /*background-image: url(Images/Layout/pagebg.gif);*/
+    /*background-color: #AAA;*/
+    /*background-color: #FFF;*/
+}
+
+.RadMenuMasterPage {
+    position: static !important;
+    /*width: 1136px;*/
+    width: 100%;
+}
+
+    .RadMenuMasterPage ul {
+        /*width: 1136px;*/
+        width: 100%;
+    }
+
+    .RadMenuMasterPage li.rmLast {
+        float: right;
+    }
+
+
+#LoadingBackground {
+    opacity: 0.5;
+    width: 100%;
+    height: 100%;
+    background-color: #FFF;
+    position: fixed;
+}
+
+#LoadingImage {
+    position: relative;
+}
+
+.publicationsPage {
+    width: 100% !important;
+}
+
+.img-rounded {
+    border-radius: 6px;
+    border: 1px solid #E5E5E5;
+}
+
+
+.LinkbuttonFilterTopic {
+    background: #2da14b!important;
+    margin-right: 3px;
+    padding-bottom: 6px !important;
+}
+
+    .LinkbuttonFilterTopic:focus, LinkbuttonFilterTopic:hover {
+        color: #D8D8D8 !important;
+    }
+
+
+
+
+.MembershipInfo li {
+    list-style: square outside none;
+    line-height: 24px;
+    font-size: 15px;
+}
+
+.ReasonsJoin {
+    line-height: 24px;
+    font-size: 15px;
+}
+
+.ScitepressSignInText span {
+    color: white !important;
+    font-weight: bold;
+}
+
+/*.filterByContextButton:focus, .filterByContextButton:hover {
+    color: #D8D8D8 !important;
+}*/
+
+.topicsDiv {
+    width: 204px;
+}
+
+.topicsDiv2 a {
+    position: relative !important;
+    top: 14px !important;
+    left: 9px !important;
+    color: #58585B !important;
+}
+
+.topicsLabel a {
+    font-size: 5px !important;
+}
+
+.topicDivLabel {
+    width: 196px;
+    margin-left: -5px;
+}
+
+.topicFiltersDivLabel {
+    /*width: 208px;*/ /*width: 217px;*/
+    width: 319px;
+}
+
+.topicWithoutSubtopicsFiltersDivLabel {
+    width: 417px;
+}
+
+.subtopicFiltersDivLabel {
+    /*width: 213px;*/
+    width: 319px;
+}
+
+.TopicsSmallLenght {
+    /*line-height: 59px;*/
+    /*margin-left: auto;
+    margin-right: auto;*/
+    margin-left: 17px;
+    width: 66%;
+}
+
+.TopicsVerySmall {
+    margin-left: 27px;
+    width: 63%;
+}
+
+
+.TopicsVerySmall2 {
+    margin-left: 17px;
+    width: 71%;
+}
+
+.TopicsVerySmall3 {
+    margin-left: 17px;
+    width: 77%;
+}
+
+.SearchHomeButtonImage {
+    background: url("images/Homepage/MainSearch/Seach_big.png") no-repeat scroll 0% 0% transparent !important;
+    left: -31px;
+    top: 1px;
+    width: 27px !important;
+    padding: 0px !important;
+    position: relative;
+    border: 0px none;
+}
+
+.container {
+    /*min-width: 1024px !important;*/
+}
+
+
+.imagePapersSearch {
+    /*margin-right: 10px;*/
+    margin-right: 55px;
+    margin-left: 95px;
+}
+
+.imageAuthorsSearch {
+    /*margin-right: 5px*/;
+    margin-right: 55px;
+}
+
+.imageCountriesSearch {
+    /*margin-right: 9px;*/
+    margin-right: 55px;
+}
+
+
+.contactAuthorName {
+    font-size: 14px;
+    font-weight: bold;
+    color: #227938;
+}
+
+.AuthorsTopicsAdvSearch {
+    margin-left: 39px !important;
+}
+
+
+.relatedBooks2Objects {
+    max-width: 36.75% !important;
+}
+
+.relatedBooks3Objects {
+    max-width: 54.75% !important;
+}
+
+.relatedBooks4Objects {
+    max-width: 73.75% !important;
+}
+
+.bx-clone {
+    display: none !important;
+}
+
+
+.authorsTopics_RowSeparator {
+    margin-right: 5px;
+}
+
+.datalistTopics {
+    /*width: 269px;*/
+    width: 100%;
+}
+
+.contactAuthor {
+    cursor: pointer;
+    background: url(../../App_Themes/BookStore/images/Email.png) no-repeat !important;
+    background-position: left;
+    padding-bottom: 28px;
+    padding-left: 32px;
+    margin-bottom: -19px;
+    background-size: 23px 20px !important;
+}
+
+    .contactAuthor span {
+        color: #2DA14B;
+        font-weight: bold;
+        font-size: 13px;
+    }
+
+
+.contactAuthorWithoutLogin {
+    cursor: pointer;
+    background: url(../../App_Themes/BookStore/images/EmailGrey.png) no-repeat !important;
+    background-position: left;
+    padding-bottom: 28px;
+    padding-left: 32px;
+    margin-bottom: -19px;
+    background-size: 23px 20px !important;
+}
+
+    .contactAuthorWithoutLogin span {
+        color: #58585b;
+        font-weight: bold;
+        font-size: 13px;
+    }
+
+
+.RadMenu_Silk {
+    font-family: Calibri,Helvetica,Arial,sans-serif !important;
+}
+
+
+.nav {
+    margin: 0px 10px 0px 0px !important;
+}
+
+.nav-tabs {
+    margin: 0px 10px 0px 0px !important;
+}
+
+.authorsTopicsControlAdv {
+    top: 1px !important;
+}
+
+.quickAbstract {
+    display: none !important;
+}
+
+.authorsSearchCriteria {
+    color: #58585b;
+    width: 144px;
+    height: 29px;
+    background: no-repeat scroll 95% 46% #EEF2EE !important;
+    display: inline-block;
+    margin-bottom: 8px;
+    margin-right: 6px;
+    border-radius: 6px;
+    position: relative;
+    top: -3px;
+}
+
+
+    .authorsSearchCriteria a {
+        position: relative;
+        top: 7px;
+        left: 9px;
+        color: #58585b;
+    }
+
+    .authorsSearchCriteria span {
+        position: relative;
+        top: 3px;
+        left: 9px;
+        color: #58585b;
+    }
+
+
+.affiliationsSearchCriteria {
+    color: #58585b;
+    width: 200px;
+    height: 29px;
+    background: no-repeat scroll 95% 46% #EEF2EE !important;
+    display: inline-block;
+    margin-bottom: 8px;
+    margin-right: 6px;
+    border-radius: 6px;
+    position: relative;
+    top: -3px;
+}
+
+
+    .affiliationsSearchCriteria a {
+        position: relative;
+        top: 7px;
+        left: 9px;
+        color: #58585b;
+    }
+
+    .affiliationsSearchCriteria span {
+        position: relative;
+        top: 3px;
+        left: 9px;
+        color: #58585b;
+    }
+
+.searchCriteria {
+    margin-top: 17px;
+}
+
+.contextSearchCriteria {
+    color: #58585b;
+    width: 350px;
+    height: 29px;
+    background: no-repeat scroll 95% 46% #EEF2EE !important;
+    display: inline-block;
+    margin-bottom: 8px;
+    margin-right: 6px;
+    border-radius: 6px;
+    position: relative;
+    top: -3px;
+}
+
+
+    .contextSearchCriteria a {
+        position: relative;
+        top: 7px;
+        left: 9px;
+        color: #58585b;
+    }
+
+    .contextSearchCriteria span {
+        position: relative;
+        top: 3px;
+        left: 9px;
+        color: #58585b;
+    }
+
+
+
+
+.LoadingSearch > .RadAjax_Telerik, .LoadingSearch > .raDiv {
+    background-size: 40px 36px;
+}
+
+.LoadingSearch > .RadAjax, .LoadingSearch > .raColor {
+    width: 81% !important;
+    height: 86% !important;
+    margin: 0px 0px 0px 44px !important;
+    padding: 0px !important;
+}
+
+
+.topicsPathList a {
+    list-style-type: circle;
+}
+
+.newTopicTab {
+    /*width: 1027px !important;*/
+}
+
+
+.newTopicTab2 {
+    width: 86.468% !important;
+}
+
+
+
+.multipleRowsColumns .rcbItem,
+.multipleRowsColumns .rcbHovered {
+    float: left;
+    margin: 0 1px;
+    min-height: 13px;
+    overflow: hidden;
+    padding: 2px 19px 2px 6px;
+    width: 213px;
+}
+
+.RadComboBox_Default .rcbArrowCell {
+    background: url("../../App_Themes/BookStore/images/ExpandedButtonGreen.png") no-repeat scroll 110% 91% transparent !important;
+    cursor: pointer !important;
+}
+
+.RadComboBox_Default .rcbInputCell {
+    display: none;
+}
+
+.RadComboBox .rcbArrowCell a {
+    cursor: pointer !important;
+}
+
+
+.searchBarTabDoi {
+    padding-left: 61px;
+    width: 350px;
+    margin-bottom: 65px;
+}
+
+
+.divMenu {
+    transform: rotate(-90deg);
+    -ms-transform: rotate(-90deg); /* IE 9 */
+    -webkit-transform: rotate(-90deg); /* Chrome, Safari, Opera */
+    width: 110px;
+    margin-top: -30px;
+    position: relative;
+    top: 248px;
+    left: 4px;
+}
+
+.RadAjax .raDiv {
+    position: fixed !important;
+}
+
+
+.tablePaperMenuSearch {
+    font-size: 14px !important;
+    width: 83px;
+}
+
+.tablePaperMenu {
+    margin-top: 7px;
+    margin-bottom: 10px;
+}
+
+
+.PaperDetailsTab {
+    width: 790px;
+    float: left;
+}
+
+.PaperDetailsList {
+    /*width: 828px;*/
+    float: left;
+    width: 85%;
+}
+
+.RadToolMenu .rtWrapper td.rtWrapperContent {
+    padding: 0px !important;
+    padding-bottom: 0px !important;
+    font: 14px Calibri,Helvetica,Arial,sans-serif !important;
+}
+
+.RadToolTipInfo {
+    position: absolute;
+}
+
+
+    .RadToolTipInfo .rtWrapper td.rtWrapperContent {
+        padding: 0px !important;
+        padding-bottom: 7px !important;
+        font: 14px Calibri,Helvetica,Arial,sans-serif !important;
+    }
+
+.defaultButton {
+    background: #227938 none repeat scroll 0% 0%;
+    float: right;
+    padding: 4px 14px;
+    font-size: 12px;
+    color: #FFF;
+    border: 0px none;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+    .defaultButton:hover, .defaultButton:focus {
+        background: #2da14b none repeat scroll 0% 0%;
+        color: black;
+        text-decoration: none;
+    }
+
+.otherButton {
+    float: right;
+    background: #2DA14B none repeat scroll 0% 0%;
+    padding: 4px 14px;
+    font-size: 12px;
+    color: #FFF;
+    border: 0px none;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
+    .otherButton:hover, .otherButton:focus {
+        background: #33b554 none repeat scroll 0% 0%;
+        color: black;
+        text-decoration: none;
+    }
+
+
+.ScitepressImageDisable .aspNetDisabled input[disabled] {
+    cursor: default !important;
+}
+
+
+
+.membershipDropdown li {
+    line-height: 21px !important;
+}
+
+
+.membershipDropdown a:hover, .membershipDropdown a:focus {
+    background-color: #FFE123 !important;
+    color: black !important;
+}
+
+@media print {
+    .noprint {
+        display: none !important;
+    }
+
+    a:link:after, a:visited:after {
+        display: none;
+        content: "";
+    }
+}
+
+
+
+.moreAbstract {
+    display: inline;
+}
+
+.lessAbstract {
+    display: none;
+}
+
+.RadWindow_Default .rwBodyLeft {
+    background-position: -7px 0px !important;
+    background-repeat: repeat-y;
+    font-size: 1px;
+    width: 7px;
+    background-image: url("WebResource.axd?d=yTmZJFyrKBHJKTWRx3gjXSmXIvjPyBkCuvdzE1KPxOr7uPJyLMv9dPWt6khSJ1wJuRIyuGwKgqgelMnh4ZZ4w9kkEBA31TBwkq0EA0E79Hbvt3CRmiT6r1BXh0_-OnlKQssiJwOTA_Eljqde3CBR996ERJo1&t=635536557740000000") !important;
+}
+
+
+.RadWindow_Default .rwBodyRight {
+    background-position: -14px 0px !important;
+    background-repeat: repeat-y;
+    font-size: 1px;
+    width: 7px;
+    background-image: url("WebResource.axd?d=yTmZJFyrKBHJKTWRx3gjXSmXIvjPyBkCuvdzE1KPxOr7uPJyLMv9dPWt6khSJ1wJuRIyuGwKgqgelMnh4ZZ4w9kkEBA31TBwkq0EA0E79Hbvt3CRmiT6r1BXh0_-OnlKQssiJwOTA_Eljqde3CBR996ERJo1&t=635536557740000000") !important;
+}
+
+.RadWindow.rwNoTitleBar table tr.rwTitleRow td.rwTopLeft {
+    background-position: 0px -128px !important;
+    width: 7px;
+    height: 7px;
+    line-height: 1px;
+    font-size: 1px;
+    background-color: transparent;
+    background-repeat: no-repeat;
+    background-image: url("WebResource.axd?d=FMcut1qn97vuHzuXa3M8Dj1PXpGeYz0lu4Hztl0bLD-04-nZYLhCyGGVC2EI3nevo3zLZbvR9IU15Gzdo87_MKlhoevURDa2jlzCl8ZpfceR5xBBXX249PQR85Hs1RtTB6o5kaWODaX1QZXFDA-Zqzw-PEw1&t=635536557740000000") !important;
+}
+
+.RadWindow.rwNoTitleBar table tr.rwTitleRow td.rwTitlebar {
+    background-image: url("WebResource.axd?d=FMcut1qn97vuHzuXa3M8Dj1PXpGeYz0lu4Hztl0bLD-04-nZYLhCyGGVC2EI3nevo3zLZbvR9IU15Gzdo87_MKlhoevURDa2jlzCl8ZpfceR5xBBXX249PQR85Hs1RtTB6o5kaWODaX1QZXFDA-Zqzw-PEw1&t=635536557740000000") !important;
+    background-position: 0px -145px !important;
+    height: 7px;
+    line-height: 0;
+    font-size: 1px;
+    background-repeat: repeat-x;
+}
+
+.RadWindow.rwNoTitleBar table tr.rwTitleRow td.rwTopRight {
+    background-image: url("WebResource.axd?d=FMcut1qn97vuHzuXa3M8Dj1PXpGeYz0lu4Hztl0bLD-04-nZYLhCyGGVC2EI3nevo3zLZbvR9IU15Gzdo87_MKlhoevURDa2jlzCl8ZpfceR5xBBXX249PQR85Hs1RtTB6o5kaWODaX1QZXFDA-Zqzw-PEw1&t=635536557740000000") !important;
+    background-position: -9px -128px !important;
+    width: 7px;
+    height: 7px;
+    line-height: 1px;
+    font-size: 1px;
+    background-color: transparent;
+    background-repeat: no-repeat;
+}
+
+
+.RadWindow .rwFooterLeft {
+    background-image: url("WebResource.axd?d=FMcut1qn97vuHzuXa3M8Dj1PXpGeYz0lu4Hztl0bLD-04-nZYLhCyGGVC2EI3nevo3zLZbvR9IU15Gzdo87_MKlhoevURDa2jlzCl8ZpfceR5xBBXX249PQR85Hs1RtTB6o5kaWODaX1QZXFDA-Zqzw-PEw1&t=635536557740000000") !important;
+    background-position: 0px -135px !important;
+    width: 7px;
+    height: 7px;
+    line-height: 1px;
+    font-size: 1px;
+    background-color: transparent;
+    background-repeat: no-repeat;
+}
+
+
+.RadWindow_Default .rwFooterCenter {
+    background-image: url("WebResource.axd?d=FMcut1qn97vuHzuXa3M8Dj1PXpGeYz0lu4Hztl0bLD-04-nZYLhCyGGVC2EI3nevo3zLZbvR9IU15Gzdo87_MKlhoevURDa2jlzCl8ZpfceR5xBBXX249PQR85Hs1RtTB6o5kaWODaX1QZXFDA-Zqzw-PEw1&t=635536557740000000") !important;
+    background-position: 0px -152px !important;
+    height: 7px;
+    line-height: 0;
+    font-size: 1px;
+    background-repeat: repeat-x;
+}
+
+
+.RadWindow .rwFooterRight {
+    background-image: url("WebResource.axd?d=FMcut1qn97vuHzuXa3M8Dj1PXpGeYz0lu4Hztl0bLD-04-nZYLhCyGGVC2EI3nevo3zLZbvR9IU15Gzdo87_MKlhoevURDa2jlzCl8ZpfceR5xBBXX249PQR85Hs1RtTB6o5kaWODaX1QZXFDA-Zqzw-PEw1&t=635536557740000000") !important;
+    background-position: -9px -135px !important;
+    width: 7px;
+    height: 7px;
+    line-height: 1px;
+    font-size: 1px;
+    background-color: transparent;
+    background-repeat: no-repeat;
+}
+
+a.rwCloseButton:hover {
+    background-image: url("WebResource.axd?d=FMcut1qn97vuHzuXa3M8Dj1PXpGeYz0lu4Hztl0bLD-04-nZYLhCyGGVC2EI3nevo3zLZbvR9IU15Gzdo87_MKlhoevURDa2jlzCl8ZpfceR5xBBXX249PQR85Hs1RtTB6o5kaWODaX1QZXFDA-Zqzw-PEw1&t=635536557740000000");
+    background-position: 0 0;
+    cursor: pointer;
+}
+
+
+.RadWindow_Default .rwTopLeft {
+    background-image: none !important;
+}
+
+.RadWindow_Default .rwTitlebar {
+    background-image: none !important;
+}
+
+.RadWindow_Default .rwTopResize {
+    background-image: none !important;
+}
+
+.RadWindow_Default .rwTopRight {
+    background-image: none !important;
+}
+
+.rwIcon {
+    display: none !important;
+}
+
+
+.RadButton_Default.windowCloseButton {
+    cursor: pointer;
+    background: url(../../App_Themes/BookStore/images/WindowClose.png) no-repeat !important;
+    background-position: left;
+    padding-bottom: 4px;
+    padding-left: 43px;
+    padding-top: 2px;
+    color: #2da14b !important;
+    /*margin-left: 89px;*/
+    margin-left: 8px;
+}
+
+    .RadButton_Default.windowCloseButton:hover, .RadButton_Default.windowCloseButton:focus {
+        background: url(../../App_Themes/BookStore/images/WindowCloseFoucs.png) no-repeat !important;
+        color: #555 !important;
+    }
+
+
+.RadWindow_Default.rwNormalWindow {
+    position: fixed !important;
+    top: 50px !important;
+}
+
+.smallMenuOptionsList a {
+    list-style-type: none !important;
+    color: white !important;
+}
+
+.smallMenuOptionsList {
+    list-style-type: none;
+}
+
+
+.RadTabMenu .rtsLink {
+    text-align: left !important;
+}
+
+
+
+.RadTabMenu .rtsLevel1 .rtsSelected {
+    background: #2DA14B none repeat-x scroll 0px 0px !important;
+}
+
+
+
+
+@font-face {
+    font-family: 'Terminator Real NFI';
+    src: url(../../App_Themes/BookStore/font/TERMINATOR_REAL_NFI.OTF);
+}
+
+.footer-top1 {
+    -webkit-box-shadow: inset 9px 7px 16px -9px rgba(0,0,0,0.56);
+    -moz-box-shadow: inset 9px 7px 16px -9px rgba(0,0,0,0.56);
+    box-shadow: 9px 7px 16px -9px rgba(0, 0, 0, 0.56) inset;
+}
+
+
+.DownloadButtonArea {
+    width: 27%;
+    min-width: 170px;
+    display: inline-block;
+    vertical-align: middle;
+    height: 80px;
+}
+
+.UserTypesInfo {
+    width: 72%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.MyPapersArea {
+    width: 27%;
+    display: inline-block;
+    height: 91px;
+    vertical-align: middle;
+    min-width: 170px;
+}
+
+.IpLimitDownloadsArea {
+    display: inline-block;
+    width: 72%;
+    vertical-align: middle;
+}
+
+
+.RadioButtonSort input[type="radio"] {
+    width: auto;
+    margin-bottom: 7px;
+    margin-right: 4px;
+}
+
+.RadioButtonSort label {
+    display: inline;
+}
+
+.RadioButtonSort {
+    margin-left: 9px;
+    margin-top: 5px;
+}
+
+.DivMultipleSortOption {
+    display: inline-block;
+    width: 42%;
+    margin-bottom: 5px;
+    max-width: 236px;
+}
+
+
+.RadioButtonListFirst label {
+    margin-right: 4px;
+}
+
+.SignupSidebar {
+    margin-top: 152px;
+}
+
+.AdvSearchSubjects {
+    display: inline-block;
+    margin-left: 109px;
+}
+
+@media (max-width:1199px ) {
+    .AdvSearchSubjects {
+        margin-left: 0px !important;
+        display: block !important;
+        margin-top: 10px;
+    }
+
+    .HomepageTopics {
+        font-size: 13px;
+    }
+}
+
+
+.masterpageImage {
+    background: url(../BookStore/images/HomeSCITEPRESSHeader03.png) !important;
+    margin-top: -4px;
+}
+
+.HomepageTopics {
+    max-width: 871px;
+}
+
+.ProceedingsIndexDoi {
+    float: right;
+}
+
+
+.TopBar a {
+    text-decoration: none !important;
+}
+
+
+
+.MyAccountUL {
+    user-select: none;
+    margin: 0 !important;
+}
+
+.MyAccountUL li {
+    background-color: #ffffff !important;
+    border: 1px solid #dcdcdc !important;
+    border-bottom-color: transparent !important;
+    border-right: 2px solid #2da14b !important;
+    list-style-type: none;
+    
+}
+
+.MyAccountUL li:last-child {
+    background-color: #ffffff !important;
+    border: 1px solid #dcdcdc !important;
+    border-right: 2px solid #2da14b !important;
+    list-style-type: none;
+    
+}
+
+.MyAccountUL a {
+    color: #000 !important;
+    padding-left: 8px !important;
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+    line-height: 30px !important;
+    font-size: 18px !important;
+}
+  a img:hover {
+            opacity: 1 !important;
+            transition: width 1s !important;
+            -moz-transition: 1s !important; /* Firefox 4 */
+            -webkit-transition: 1s !important; /* Safari and Chrome */
+            -o-transition: 1s !important;  /* Opera */
+        }
+
+ .primorisPopUpCssOut2 {
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    border-radius: 20px;
+    border-radius: 20px;
+    background-color: #ffffff;
+    position: fixed;
+    left: 100px;
+    top: 500px;
+    opacity: .95;
+    border: solid 5px #F5F5F5;
+}

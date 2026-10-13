@@ -1,0 +1,7 @@
+2026/10/13-22:15:09.917 23cc Reusing MANIFEST D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_chrome\Default\IndexedDB\https_onlinelibrary.wiley.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/10/13-22:15:09.917 23cc Recovering log #4
+2026/10/13-22:15:09.917 23cc Reusing old log D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_chrome\Default\IndexedDB\https_onlinelibrary.wiley.com_0.indexeddb.leveldb/000004.log 
+2026/10/13-22:15:09.922 3ee4 Level-0 table #8: started
+2026/10/13-22:15:09.924 3ee4 Level-0 table #8: 1421 bytes OK
+2026/10/13-22:15:09.925 3ee4 Delete type=0 #4
+2026/10/13-22:15:09.925 3ee4 Manual compaction at level-0 from '\x00\x02\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x03\x00\x00\x00' @ 0 : 0; will stop at (end)
