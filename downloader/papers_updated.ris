@@ -1477,6 +1477,7 @@ AN  - rayyan-642304618
 N1  - <p>Export Date: 01 August 2026; Cited By: 6</p>
 KW  - source:scopus
 N1  - <div data-schema-version="9"><p>s</p></div>
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -1513,6 +1514,7 @@ AN  - rayyan-642304600
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
 N1  - <div data-schema-version="9"><p>s</p></div>
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -1588,6 +1590,7 @@ AN  - rayyan-642304593
 N1  - <p>Export Date: 01 August 2026; Cited By: 35</p>
 KW  - source:scopus
 N1  - <div data-schema-version="9"><p>s</p></div>
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -1619,6 +1622,7 @@ AN  - rayyan-642304582
 N1  - <p>Export Date: 01 August 2026; Cited By: 1</p>
 KW  - source:scopus
 N1  - <div data-schema-version="9"><p>s</p></div>
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -1651,6 +1655,7 @@ KW  - Iterative methods
 KW  - Mobile Application
 KW  - Tunneling
 N1  - <div data-schema-version="9"><p>s</p></div>
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -1868,6 +1873,7 @@ AN  - rayyan-642304478
 L1  - https://www.frontiersin.org/articles/10.3389/fpls.2024.1468676/pdf
 N1  - <p>Export Date: 01 August 2026; Cited By: 7</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - CONF
@@ -1921,6 +1927,7 @@ KW  - Agricultural Large Models
 KW  - Collaboration
 KW  - source:ieee
 KW  - Real-time systems
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -1937,6 +1944,7 @@ UR  - https://www.scopus.com/pages/publications/85209241015?origin=resultslist
 AN  - rayyan-642304472
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>n</p></div>
 ER  - 
 
 TY  - CONF
@@ -1977,6 +1985,7 @@ KW  - PEFT
 KW  - Databases
 KW  - Knowledge Graph
 KW  - Question-Answering Chatbot
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -1993,6 +2002,7 @@ UR  - https://www.scopus.com/pages/publications/105015508355?origin=resultslist
 AN  - rayyan-642304466
 N1  - <p>Export Date: 01 August 2026; Cited By: 1</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -2017,6 +2027,7 @@ AN  - rayyan-642304465
 L1  - https://www.mdpi.com/2077-0472/14/8/1359/pdf?version=1723630868
 N1  - <p>Export Date: 01 August 2026; Cited By: 34</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -2033,6 +2044,7 @@ UR  - https://www.scopus.com/pages/publications/85208531185?origin=resultslist
 AN  - rayyan-642304464
 N1  - <p>Export Date: 01 August 2026; Cited By: 55</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -2051,6 +2063,7 @@ UR  - https://www.scopus.com/pages/publications/105019292019?origin=resultslist
 AN  - rayyan-642304459
 N1  - <p>Export Date: 01 August 2026; Cited By: 1</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -2067,6 +2080,7 @@ UR  - https://www.scopus.com/pages/publications/85200748633?origin=resultslist
 AN  - rayyan-642304455
 N1  - <p>Export Date: 01 August 2026; Cited By: 3</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>n</p></div>
 ER  - 
 
 TY  - JOUR
@@ -2087,6 +2101,7 @@ UR  - https://www.scopus.com/pages/publications/85205218082?origin=resultslist
 AN  - rayyan-642304449
 N1  - <p>Export Date: 01 August 2026; Cited By: 14</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -2131,6 +2146,7 @@ AN  - rayyan-642304433
 L1  - https://www.mdpi.com/2223-7747/13/7/972/pdf?version=1711597524
 N1  - <p>Export Date: 01 August 2026; Cited By: 58</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -2147,6 +2163,7 @@ UR  - https://www.scopus.com/pages/publications/105015671464?origin=resultslist
 AN  - rayyan-642304425
 N1  - <p>Export Date: 01 August 2026; Cited By: 5</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - CONF
@@ -2164,6 +2181,7 @@ UR  - https://www.scopus.com/pages/publications/85199009097?origin=resultslist
 AN  - rayyan-642304404
 N1  - <p>Export Date: 01 August 2026; Cited By: 1</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -2179,6 +2197,7 @@ UR  - https://www.scopus.com/pages/publications/85216192578?origin=resultslist
 AN  - rayyan-642304399
 N1  - <p>Export Date: 01 August 2026; Cited By: 4</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - JOUR
@@ -2196,6 +2215,7 @@ AN  - rayyan-642304393
 L1  - https://www.mdpi.com/2076-3417/14/18/8350/pdf?version=1726554846
 N1  - <p>Export Date: 01 August 2026; Cited By: 24</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - JOUR
@@ -2241,6 +2261,7 @@ KW  - Natural languages
 KW  - Forestry
 KW  - Robots
 KW  - source:ieee
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -2259,6 +2280,7 @@ UR  - https://www.scopus.com/pages/publications/105018915868?origin=resultslist
 AN  - rayyan-642304374
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>n</p></div>
 ER  - 
 
 TY  - JOUR
@@ -2347,6 +2369,7 @@ UR  - https://www.scopus.com/pages/publications/85211753534?origin=resultslist
 AN  - rayyan-642304358
 N1  - <p>Export Date: 01 August 2026; Cited By: 8</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -2366,6 +2389,7 @@ UR  - https://www.scopus.com/pages/publications/85187788566?origin=resultslist
 AN  - rayyan-642304341
 N1  - <p>Export Date: 01 August 2026; Cited By: 1</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>n</p></div>
 ER  - 
 
 TY  - CONF
@@ -2396,6 +2420,7 @@ KW  - Accuracy
 KW  - Convolution
 KW  - LLaVA
 KW  - Phytopathological Multimodal Data
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -2410,6 +2435,7 @@ UR  - https://www.scopus.com/pages/publications/85217055110?origin=resultslist
 AN  - rayyan-642304318
 N1  - <p>Export Date: 01 August 2026; Cited By: 1</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -2427,6 +2453,7 @@ UR  - https://www.scopus.com/pages/publications/105031371762?origin=resultslist
 AN  - rayyan-642304314
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -2443,6 +2470,7 @@ UR  - https://www.scopus.com/pages/publications/85211484299?origin=resultslist
 AN  - rayyan-642304311
 N1  - <p>Export Date: 01 August 2026; Cited By: 26</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -2476,6 +2504,7 @@ KW  - cGAN
 KW  - Disease Detection
 KW  - Gemini API
 KW  - Smart systems
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -2496,6 +2525,7 @@ UR  - https://www.scopus.com/pages/publications/85218912430?origin=resultslist
 AN  - rayyan-642304298
 N1  - <p>Export Date: 01 August 2026; Cited By: 20</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -2518,6 +2548,7 @@ UR  - https://www.scopus.com/pages/publications/105007619126?origin=resultslist
 AN  - rayyan-642304296
 N1  - <p>Export Date: 01 August 2026; Cited By: 19</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -2564,6 +2595,7 @@ UR  - https://www.scopus.com/pages/publications/85212246153?origin=resultslist
 AN  - rayyan-642304292
 N1  - <p>Export Date: 01 August 2026; Cited By: 4</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - CONF
@@ -2643,6 +2675,7 @@ UR  - https://www.scopus.com/pages/publications/85218455341?origin=resultslist
 AN  - rayyan-642304276
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>n</p></div>
 ER  - 
 
 TY  - CONF
@@ -2688,6 +2721,7 @@ AN  - rayyan-642304265
 L1  - https://jeasd.uomustansiriyah.edu.iq/index.php/jeasd/article/download/2732/1801
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - CONF
@@ -2703,6 +2737,7 @@ UR  - https://www.scopus.com/pages/publications/105011083116?origin=resultslist
 AN  - rayyan-642304259
 N1  - <p>Export Date: 01 August 2026; Cited By: 1</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -2724,6 +2759,7 @@ AN  - rayyan-642304258
 L1  - https://www.mdpi.com/2076-2615/15/15/2158/pdf?version=1753151277
 N1  - <p>Export Date: 01 August 2026; Cited By: 1</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - CONF
@@ -2740,7 +2776,7 @@ SP  - 332
 EP  - 339
 UR  - https://www.scopus.com/pages/publications/105021830752?origin=resultslist
 AN  - rayyan-642304252
-N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
+N1  - <div data-schema-version="9"><p>d</p></div>
 KW  - source:scopus
 ER  - 
 
@@ -2777,6 +2813,7 @@ AN  - rayyan-642304249
 L1  - https://www.acspublisher.com/journals/index.php/ijee/article/download/22860/19686
 N1  - <p>Export Date: 01 August 2026; Cited By: 4</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - CONF
@@ -2797,6 +2834,7 @@ UR  - https://www.scopus.com/pages/publications/85210144021?origin=resultslist
 AN  - rayyan-642304247
 N1  - <p>Export Date: 01 August 2026; Cited By: 7</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>n</p></div>
 ER  - 
 
 TY  - JOUR
@@ -2818,6 +2856,7 @@ UR  - https://www.scopus.com/pages/publications/85219056351?origin=resultslist
 AN  - rayyan-642304245
 N1  - <p>Export Date: 01 August 2026; Cited By: 14</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - JOUR
@@ -2839,6 +2878,7 @@ AN  - rayyan-642304242
 L1  - https://www.mdpi.com/2313-576X/11/1/15/pdf?version=1738762295
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - JOUR
@@ -2880,6 +2920,7 @@ UR  - https://www.scopus.com/pages/publications/105013737985?origin=resultslist
 AN  - rayyan-642304235
 N1  - <p>Export Date: 01 August 2026; Cited By: 12</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -2923,6 +2964,7 @@ UR  - https://www.scopus.com/pages/publications/105024421942?origin=resultslist
 AN  - rayyan-642304228
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -2942,6 +2984,7 @@ UR  - https://www.scopus.com/pages/publications/85219198951?origin=resultslist
 AN  - rayyan-642304223
 N1  - <p>Export Date: 01 August 2026; Cited By: 3</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>n</p></div>
 ER  - 
 
 TY  - CONF
@@ -2961,6 +3004,7 @@ UR  - https://www.scopus.com/pages/publications/86000713671?origin=resultslist
 AN  - rayyan-642304220
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>n</p></div>
 ER  - 
 
 TY  - CONF
@@ -2979,6 +3023,7 @@ UR  - https://www.scopus.com/pages/publications/105021827793?origin=resultslist
 AN  - rayyan-642304219
 N1  - <p>Export Date: 01 August 2026; Cited By: 1</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>n</p></div>
 ER  - 
 
 TY  - CONF
@@ -2998,7 +3043,7 @@ SP  - 3095
 EP  - 3097
 UR  - https://www.scopus.com/pages/publications/105011823909?origin=resultslist
 AN  - rayyan-642304217
-N1  - <p>Export Date: 01 August 2026; Cited By: 1</p>
+N1  - <div data-schema-version="9"><p>d</p>
 KW  - source:scopus
 ER  - 
 
@@ -3020,6 +3065,7 @@ AN  - rayyan-642304215
 L1  - https://www.mdpi.com/2673-2688/6/9/207/pdf?version=1756464323
 N1  - <p>Export Date: 01 August 2026; Cited By: 1</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - JOUR
@@ -3100,6 +3146,7 @@ UR  - https://www.scopus.com/pages/publications/105020206045?origin=resultslist
 AN  - rayyan-642304203
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>n</p></div>
 ER  - 
 
 TY  - CONF
@@ -3176,6 +3223,7 @@ UR  - https://www.scopus.com/pages/publications/105000382643?origin=resultslist
 AN  - rayyan-642304190
 N1  - <p>Export Date: 01 August 2026; Cited By: 17</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -3214,6 +3262,7 @@ UR  - https://www.scopus.com/pages/publications/105014908795?origin=resultslist
 AN  - rayyan-642304187
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -3232,6 +3281,7 @@ AN  - rayyan-642304185
 L1  - https://www.frontiersin.org/articles/10.3389/fpls.2025.1536226/pdf
 N1  - <p>Export Date: 01 August 2026; Cited By: 14</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - CONF
@@ -3265,6 +3315,7 @@ KW  - Geolocation
 KW  - Retrieval-Augmented Generation (RAG)
 KW  - Time factors
 KW  - Weather Data
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -3281,6 +3332,7 @@ UR  - https://www.scopus.com/pages/publications/105037828540?origin=resultslist
 AN  - rayyan-642304171
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -3322,6 +3374,7 @@ UR  - https://www.scopus.com/pages/publications/105010225492?origin=resultslist
 AN  - rayyan-642304166
 N1  - <p>Export Date: 01 August 2026; Cited By: 3</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -3363,6 +3416,7 @@ KW  - vision language models
 KW  - Data privacy
 KW  - Distance measurement
 KW  - in-context learning
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -3397,6 +3451,7 @@ KW  - G-code
 KW  - robotic peeling
 KW  - Spirals
 KW  - Surface treatment
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -3416,6 +3471,7 @@ UR  - https://www.scopus.com/pages/publications/105009408589?origin=resultslist
 AN  - rayyan-642304158
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>n</p></div>
 ER  - 
 
 TY  - JOUR
@@ -3431,6 +3487,7 @@ AN  - rayyan-642304157
 L1  - https://www.frontiersin.org/articles/10.3389/fpls.2025.1710188/pdf
 N1  - <p>Export Date: 01 August 2026; Cited By: 2</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - JOUR
@@ -3471,6 +3528,7 @@ UR  - https://www.scopus.com/pages/publications/105036892400?origin=resultslist
 AN  - rayyan-642304147
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -3509,6 +3567,7 @@ UR  - https://www.scopus.com/pages/publications/105012029462?origin=resultslist
 AN  - rayyan-642304141
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -3527,6 +3586,7 @@ AN  - rayyan-642304133
 L1  - https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0325332&type=printable
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - JOUR
@@ -3553,6 +3613,7 @@ UR  - https://www.scopus.com/pages/publications/105003406944?origin=resultslist
 AN  - rayyan-642304131
 N1  - <p>Export Date: 01 August 2026; Cited By: 15</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -3568,6 +3629,8 @@ UR  - https://www.scopus.com/pages/publications/105031360048?origin=resultslist
 AN  - rayyan-642304126
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+DO  - 10.1101/2025.07.14.664780
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - CONF
@@ -3586,6 +3649,7 @@ UR  - https://www.scopus.com/pages/publications/105022129202?origin=resultslist
 AN  - rayyan-642304125
 N1  - <p>Export Date: 01 August 2026; Cited By: 1</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -3613,6 +3677,7 @@ UR  - https://www.scopus.com/pages/publications/85201463745?origin=resultslist
 AN  - rayyan-642304124
 N1  - <p>Export Date: 01 August 2026; Cited By: 23</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -3646,6 +3711,7 @@ UR  - https://www.scopus.com/pages/publications/105015425498?origin=resultslist
 AN  - rayyan-642304109
 N1  - <p>Export Date: 01 August 2026; Cited By: 2</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -3661,6 +3727,7 @@ UR  - https://www.scopus.com/pages/publications/105006939362?origin=resultslist
 AN  - rayyan-642304104
 N1  - <p>Export Date: 01 August 2026; Cited By: 2</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -3680,6 +3747,7 @@ AN  - rayyan-642304103
 L1  - https://etasr.com/index.php/ETASR/article/download/9959/4823
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - CONF
@@ -3698,6 +3766,7 @@ AN  - rayyan-642304095
 L1  - https://ojs.aaai.org/index.php/AAAI/article/download/35327/37482
 N1  - <p>Export Date: 01 August 2026; Cited By: 1</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - JOUR
@@ -3721,6 +3790,7 @@ UR  - https://www.scopus.com/pages/publications/105005090676?origin=resultslist
 AN  - rayyan-642304094
 N1  - <p>Export Date: 01 August 2026; Cited By: 12</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -3760,6 +3830,7 @@ UR  - https://www.scopus.com/pages/publications/105010757869?origin=resultslist
 AN  - rayyan-642304086
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -3780,6 +3851,7 @@ UR  - https://www.scopus.com/pages/publications/105035924216?origin=resultslist
 AN  - rayyan-642304085
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -3799,6 +3871,7 @@ AN  - rayyan-642304083
 L1  - https://www.foodsystemsjournal.org/index.php/fsj/article/download/1432/1410
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - CONF
@@ -3820,6 +3893,7 @@ UR  - https://www.scopus.com/pages/publications/105024065634?origin=resultslist
 AN  - rayyan-642304081
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -3835,6 +3909,7 @@ UR  - https://www.scopus.com/pages/publications/105007439424?origin=resultslist
 AN  - rayyan-642304079
 N1  - <p>Export Date: 01 August 2026; Cited By: 3</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -3850,6 +3925,7 @@ UR  - https://www.scopus.com/pages/publications/105019644112?origin=resultslist
 AN  - rayyan-642304078
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>n</p></div>
 ER  - 
 
 TY  - JOUR
@@ -3867,6 +3943,7 @@ UR  - https://www.scopus.com/pages/publications/85215788683?origin=resultslist
 AN  - rayyan-642304077
 N1  - <p>Export Date: 01 August 2026; Cited By: 13</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - JOUR
