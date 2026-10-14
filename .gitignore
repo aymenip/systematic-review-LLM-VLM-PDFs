@@ -1,0 +1,5 @@
+/downloader/browser*
+/downloader/browser_profile_*
+/downloader/browser_profile_chrome
+/downloader/browser_profile_msedge
+/downloader/browser_profile_chromium
