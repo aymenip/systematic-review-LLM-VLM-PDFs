@@ -1,4 +1,0 @@
-2026/10/13-22:15:35.220 38f4 Reusing MANIFEST D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_chrome\Default\IndexedDB\https_onlinelibrary.wiley.com_0.indexeddb.leveldb/MANIFEST-000001
-2026/10/13-22:15:35.220 38f4 Recovering log #7
-2026/10/13-22:15:35.220 38f4 Reusing old log D:\GitHub\systematic-review-LLM-VLM-PDFs\downloader\browser_profile_chrome\Default\IndexedDB\https_onlinelibrary.wiley.com_0.indexeddb.leveldb/000007.log 
-2026/10/13-22:15:35.224 23cc Manual compaction at level-0 from '\x00\x03\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x04\x00\x00\x00' @ 0 : 0; will stop at (end)
