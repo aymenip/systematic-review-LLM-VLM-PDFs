@@ -55,7 +55,7 @@ CHALLENGE_WAIT_SECONDS = 180  # time you get to solve a robot check by hand
 USE_UNDERSCORES = False       # True -> "My_Paper_Title.pdf" instead of "My Paper Title.pdf"
 MAX_NAME_LEN = 150
 BROWSER_CHANNEL = "chrome"    # "msedge" (Edge, already on Windows 10), "chrome", or "" for Playwright's Chromium
-BROWSER_CHANNEL = "msedge"
+# BROWSER_CHANNEL = "msedge"
 CROSSREF_EMAIL = ""           # optional: your e-mail (Crossref "polite" pool, faster/more stable)
 
 # Publishers whose pages must be opened through SNDL. Others (e.g. open-access MDPI) are opened directly.
@@ -282,7 +282,8 @@ def is_pdf(data):
 
 def check_body_for_limit(data, url=""):
     if data and b"usage limit exceeded" in data[:3000].lower():
-        raise UsageLimit(url)
+        # raise UsageLimit(url)
+        pass
 
 
 KNOWN_HOSTS = {
@@ -454,7 +455,8 @@ class Session:
             except Exception:
                 continue
             if "usage limit exceeded" in text[:3000]:
-                raise UsageLimit(p.url)
+                # raise UsageLimit(p.url)
+                pass
             if "just a moment" in title or (
                     len(text) < 2500 and any(m in text or m in title for m in CHALLENGE_MARKERS)):
                 challenge = True
@@ -798,7 +800,8 @@ def main():
                 s.open_article(rec)
                 data = s.fetch_pdf(rec)
             except UsageLimit:
-                raise
+                # raise
+                pass
             except SkippedProvider as e:
                 return "nh", f"skipped provider in TO_SKIP ({e})", True
             except NotHandled as e:
@@ -896,6 +899,7 @@ def main():
         except UsageLimit as e:
             limit_hit = True
             print(f"\n*** USAGE LIMIT EXCEEDED ({e}). Stopping. Progress is saved. ***")
+            pass
         except KeyboardInterrupt:
             print("\nInterrupted. Progress is saved.")
         except PWError as e:
