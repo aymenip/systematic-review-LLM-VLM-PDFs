@@ -55,6 +55,7 @@ CHALLENGE_WAIT_SECONDS = 180  # time you get to solve a robot check by hand
 USE_UNDERSCORES = False       # True -> "My_Paper_Title.pdf" instead of "My Paper Title.pdf"
 MAX_NAME_LEN = 150
 BROWSER_CHANNEL = "chrome"    # "msedge" (Edge, already on Windows 10), "chrome", or "" for Playwright's Chromium
+BROWSER_CHANNEL = "msedge"
 CROSSREF_EMAIL = ""           # optional: your e-mail (Crossref "polite" pool, faster/more stable)
 
 # Publishers whose pages must be opened through SNDL. Others (e.g. open-access MDPI) are opened directly.

@@ -5341,6 +5341,7 @@ UR  - https://www.scopus.com/pages/publications/105020245298?origin=resultslist
 AN  - rayyan-642303791
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - CONF
@@ -5371,6 +5372,7 @@ KW  - Design methodology
 KW  - Retrieval augmented generation
 KW  - Codes
 KW  - Engines
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -5391,6 +5393,7 @@ UR  - https://www.scopus.com/pages/publications/105028329873?origin=resultslist
 AN  - rayyan-642303782
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - JOUR
@@ -5409,6 +5412,7 @@ UR  - https://www.scopus.com/pages/publications/105018045058?origin=resultslist
 AN  - rayyan-642303779
 N1  - <p>Export Date: 01 August 2026; Cited By: 4</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -5454,6 +5458,7 @@ AN  - rayyan-642303771
 L1  - https://www.journalofdairyscience.org/article/S0022-0302(25)00727-1/pdf
 N1  - <p>Export Date: 01 August 2026; Cited By: 5</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -5476,6 +5481,7 @@ UR  - https://www.scopus.com/pages/publications/105031675938?origin=resultslist
 AN  - rayyan-642303770
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - CONF
@@ -5550,6 +5556,7 @@ AN  - rayyan-642303748
 L1  - https://ieeexplore.ieee.org/stampPDF/getPDF.jsp?tp=&arnumber=11543435&ref=
 N1  - <p>Export Date: 01 August 2026; Cited By: 0</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -5568,6 +5575,7 @@ AN  - rayyan-642303736
 L1  - https://www.agroengineering.org/jae/article/download/1908/1425
 N1  - <p>Export Date: 01 August 2026; Cited By: 1</p>
 KW  - source:scopus
+N1  - <div data-schema-version="9"><p>d</p></div>
 ER  - 
 
 TY  - CONF
