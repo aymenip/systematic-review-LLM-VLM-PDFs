@@ -345,3 +345,45 @@
 09:25:15 tab closed: https://journal.agrimetassociation.org/index.php/jam/article/view/3081/1736
 09:25:15 tab closed: https://login.www.sndl1.arn.dz/menu
 09:25:15 BROWSER/CONTEXT CLOSED
+09:19:54 launched chromium
+09:19:54 tab opened
+09:19:59 navigated: https://login.www.sndl1.arn.dz/login
+09:19:59 tab opened
+09:19:59 navigated: https://www.sndl.cerist.dz/login.php?pr=1&url=^U
+09:20:04 tab closed: about:blank
+09:20:04 tab opened
+09:20:05 navigated: https://www.mdpi.com/2073-4395/16/2/218
+09:20:06 navigated: https://www.mdpi.com/2073-4395/16/2/218
+09:20:13 PDF response: https://mdpi-res.com/d_attachment/agronomy/agronomy-16-00218/article_deploy/agronomy-16-00218.pdf?version=1768548163
+09:20:18 tab closed: https://www.mdpi.com/2073-4395/16/2/218
+09:20:18 tab closed: https://www.sndl.cerist.dz/login.php?pr=1&url=^U
+09:20:18 BROWSER/CONTEXT CLOSED
+09:20:23 launched chromium
+09:20:23 tab opened
+09:20:26 navigated: https://login.www.sndl1.arn.dz/login
+09:20:40 navigated: https://www.sndl.cerist.dz/login.php?pr=1&url=^U
+09:20:40 navigated: https://login.www.sndl1.arn.dz/menu
+09:20:40 tab opened
+09:20:47 navigated: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0336105
+09:20:53 PDF response: https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0336105&type=printable
+09:20:53 tab opened
+09:20:53 tab closed: 
+09:20:55 PDF response: https://s3-eu-west-1.amazonaws.com/ppreviews-plos-725668748/59365662/preview.pdf?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential
+09:21:30 navigated: https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2026.1855851/full
+09:21:31 navigated: https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2026.1855851/full
+09:21:31 navigated: https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2026.1855851/full
+09:21:31 navigated: https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2026.1855851/full
+09:21:33 navigated: https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2026.1855851/full
+09:21:34 PDF response: https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2026.1855851/pdf
+09:22:16 navigated: https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2026.1855851/full
+09:22:17 navigated: https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1759296/full
+09:22:18 navigated: https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1759296/full
+09:22:18 navigated: https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1759296/full
+09:22:18 navigated: https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1759296/full
+09:22:21 PDF response: https://www.pewresearch.org/wp-content/uploads/sites/20/2024/12/PS_2024.12.9_Climate_REPORT.pdf
+09:22:21 tab opened
+09:22:21 tab closed: 
+09:22:42 navigated: https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1759296/full
+09:22:43 navigated: https://dl.acm.org/doi/10.1145/3757372.3771857
+09:22:49 PDF response: https://dl.acm.org/doi/pdf/10.1145/3757372.3771857?download=true
+09:23:24 navigated: https://www.scitepress.org/Link.aspx?doi=10.5220/0014484100004052
