@@ -48,6 +48,8 @@ SNDL_SUFFIX = "www.sndl1.arn.dz"
 SNDL_HOME = "https://www.sndl1.arn.dz"
 
 DELAY_RANGE = (15, 35)        # seconds between papers (random)
+SHORT_DELAY_RANGE = (3, 4)    # shorter wait after a paper that was "not handled" because its provider
+                              # is in TO_SKIP, or because it was an unknown site with no download button
 MAX_PER_RUN = 40              # papers processed per run (stay polite)
 PAGE_TIMEOUT_MS = 45_000
 PDF_WAIT_SECONDS = 25         # wait after each click for a PDF to appear
@@ -768,6 +770,7 @@ def main():
     limit_hit = False
     done_count = n_count = nh_count = limit_count = 0
     failures = []
+    next_delay_range = DELAY_RANGE  # wait range before the next paper (set by handle())
 
     with sync_playwright() as pw:
         ctx = None
@@ -827,7 +830,7 @@ def main():
 
         def handle(rec, idx, total):
             """Returns (status, was_skipped)."""
-            nonlocal done_count, n_count, nh_count, limit_count
+            nonlocal done_count, n_count, nh_count, limit_count, next_delay_range
             print(f"[{idx}/{total}] {rec.title[:90]}")
 
             # 1. Fast pre-check before any Crossref or browser navigation
@@ -851,6 +854,11 @@ def main():
                     status, detail, was_skipped = "n", "no DOI or URL in record", True
                 else:
                     status, detail, was_skipped = attempt(rec)
+
+            # Short wait after "nh: skipped provider in TO_SKIP" or "unknown site, no download button"
+            short_wait = status == "nh" and (
+                detail.startswith("skipped provider in TO_SKIP") or detail.startswith("unknown site"))
+            next_delay_range = SHORT_DELAY_RANGE if short_wait else DELAY_RANGE
 
             if status == "limit":
                 # Usage limit: no note, RIS untouched (paper stays pending for the next run)
@@ -880,7 +888,7 @@ def main():
                 will_skip_immediately = guess_publisher(rec) in TO_SKIP or (not rec.doi and not rec.url and not rec.title)
                 
                 if need_delay and not will_skip_immediately:
-                    wait = random.uniform(*DELAY_RANGE)
+                    wait = random.uniform(*next_delay_range)
                     print(f"  (waiting {wait:.0f}s)")
                     s.pause(int(wait * 1000))
                 

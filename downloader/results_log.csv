@@ -191,3 +191,10 @@
 2026-10-16T15:30:33,nh,Development of a Vermin Detection System Using Multimodal Large Language Models,10.20965/jrm.2026.p0460,"unknown site, no download button found: https://www.fujipress.jp/jrm/rb/robot003800020460/"
 2026-10-16T15:31:12,d,Research on Agricultural Skill Cognition and Assessment System Based on Multimodal Large Models,10.1145/3797552.3797672,Research on Agricultural Skill Cognition and Assessment System Based on Multimodal Large Models.pdf
 2026-10-16T15:31:12,nh,Can generative AI make farming decisions? Current status and future pathways – A case study in row crop production with ChatGPT,10.1016/j.aiia.2026.03.008,skipped provider in TO_SKIP (sciencedirect)
+2026-10-16T15:32:15,error,Krishi Saathi: A farmer-centric conversational assistant for scalable agriculture advisory in India,10.1117/12.3109424,"TimeoutError: Page.goto: Timeout 45000ms exceeded.
+Call log:
+  - navigating to ""https://www.spiedigitallibrary.org/conference-proceedings-of-spie/14183/3109424/Krishi-Saathi--a-farmer-centric-conversational-assista"
+2026-10-16T15:32:15,nh,PlantIF: Multimodal semantic interactive fusion via graph learning for plant disease diagnosis,10.1016/j.plaphe.2025.100132,skipped provider in TO_SKIP (sciencedirect)
+2026-10-16T15:32:15,nh,Fine-Tuning Vision-Language Models for Video Question Answering in Livestock Monitoring,10.1109/IE69249.2026.11539032,skipped provider in TO_SKIP (ieee)
+2026-10-16T15:32:35,d,LPDiag: LLM-Enhanced Multimodal Prototype Learning Framework for Intelligent Tomato Leaf Disease Diagnosis,10.3390/agriculture16040419,LPDiag LLM-Enhanced Multimodal Prototype Learning Framework for Intelligent Tomato Leaf Disease Diagnosis.pdf
+2026-10-16T15:32:35,nh,GreenGuard: A neuro-symbolic edge-LLM controller for safe and energy-aware greenhouse microclimate regulation,10.1016/j.atech.2026.102186,skipped provider in TO_SKIP (sciencedirect)
