@@ -9528,6 +9528,7 @@ KW  - Accuracy
 KW  - Testing
 KW  - Recommendation System
 KW  - TabNet
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -9563,6 +9564,7 @@ KW  - Redundancy
 KW  - Event surveillance
 KW  - novelty detection
 KW  - text mining
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -9664,6 +9666,7 @@ KW  - visual question answering
 KW  - Cross-modal semantic interaction
 KW  - domain-specific datasets
 KW  - multi-modal tasks
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -9702,6 +9705,7 @@ KW  - intelligent actuator control
 KW  - NASA
 KW  - NASA Earth data
 KW  - Water conservation
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -9814,6 +9818,7 @@ KW  - multilingual NLP
 KW  - Speech coding
 KW  - STTTTS pipeline
 KW  - voice assistant
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -9853,6 +9858,7 @@ KW  - agricultural-BERT
 KW  - knowledge retrieval
 KW  - Llama 3.1
 KW  - weight voting average ensemble
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -9888,6 +9894,7 @@ KW  - Real-time systems
 KW  - ML
 KW  - Testing
 KW  - Disease Detection
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -9962,6 +9969,7 @@ KW  - DST
 KW  - Rural areas
 KW  - rural connectivity
 KW  - Socioeconomics
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -10003,6 +10011,7 @@ KW  - attribute-guided CLIP
 KW  - fine-grained recognition
 KW  - vision-language model
 KW  - zero-shot learning
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -10033,6 +10042,7 @@ KW  - Graphics processing units
 KW  - large language models
 KW  - fine-tuning
 KW  - Turkish LLM dataset
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -10144,6 +10154,7 @@ KW  - End-to-End Encryption
 KW  - LLM Deployment
 KW  - Private Blockchain
 KW  - Secure AI Systems
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -10177,6 +10188,7 @@ KW  - Irrigation Practices
 KW  - knowledge
 KW  - Retrieval Augmented Generation
 KW  - Virtual assistants
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -10295,6 +10307,7 @@ KW  - Kisan-Mitra
 KW  - Multilingual chatbot
 KW  - Rural technology
 KW  - Transformer architecture
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -10329,6 +10342,7 @@ KW  - VQA
 KW  - Agricultrue
 KW  - Multi-agent
 KW  - Multimodel Large Language Models
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -10448,6 +10462,7 @@ KW  - source:ieee
 KW  - Accuracy
 KW  - Recurrent neural networks
 KW  - Agricultural yield
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -10481,6 +10496,7 @@ KW  - Chatbots
 KW  - Conversational AI
 KW  - Knowledgebase
 KW  - Water quality
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -10554,6 +10570,7 @@ KW  - Acidification
 KW  - Acidified Farmland Management
 KW  - Knowledge Graph Construction
 KW  - Ontology-Based Framework
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -10625,6 +10642,7 @@ KW  - network visualization
 KW  - photosynthesis
 KW  - Photosynthesis
 KW  - scientific literature analysis
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -10666,6 +10684,7 @@ KW  - dairy cattle welfare indicator
 KW  - digital livestock management
 KW  - simulation-based reasoning
 KW  - social network analysis
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -10787,6 +10806,7 @@ KW  - FAIR principles
 KW  - Multi-Agent
 KW  - Multi-agent systems
 KW  - Paradigm shift
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -10820,6 +10840,7 @@ KW  - Retrieval augmented generation
 KW  - Retrieval-Augmented Generation
 KW  - Chain-of-Thought
 KW  - Corn Cultivation
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -10859,6 +10880,7 @@ KW  - Agricultural pest segmentation
 KW  - automatic dataset construction
 KW  - large multimodal models
 KW  - reasoning segmentation
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -10938,6 +10960,7 @@ KW  - Trees (botanical)
 KW  - Parameter-Efficient Fine-Tuning
 KW  - Low Rank Adaptation
 KW  - Plant Leaf Disease
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -10976,6 +10999,7 @@ KW  - Vision-language models
 KW  - Contrastive learning
 KW  - Annotations
 KW  - manifestation-aware learning
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -11054,6 +11078,7 @@ KW  - Microprocessors
 KW  - source:ieee
 KW  - Greenhouses
 KW  - Higher and Professional Education
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -11094,6 +11119,7 @@ KW  - Marine Shrimp
 KW  - Swin Transformer V2
 KW  - Telemedicine
 KW  - Web application
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -11131,6 +11157,7 @@ KW  - Document Processing
 KW  - Domain Specific Fine-Tuning
 KW  - GEMMA-2
 KW  - Speech Interfaces
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -11226,6 +11253,7 @@ KW  - source:ieee
 KW  - Vectors
 KW  - Dictionaries
 KW  - Switches
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -11297,6 +11325,7 @@ KW  - Prompt Learning
 KW  - Cross-path Alignment
 KW  - Parameter-Efficient Fine-Tuning
 KW  - Pest Recognition
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -11351,6 +11380,7 @@ EP  - 18
 AN  - rayyan-642302566
 Y2  - 0011/01/01/
 KW  - source:ieee
+N1  - <div data-schema-version="9"><p>n</p></div>
 ER  - 
 
 TY  - JOUR
@@ -11388,6 +11418,7 @@ KW  - Detectors
 KW  - lightweight model optimization
 KW  - Low-altitude remote sensing
 KW  - small-object detection
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -11420,6 +11451,7 @@ KW  - Fruit quality classification
 KW  - Quality detection
 KW  - Sorting
 KW  - Supply chains
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -11452,6 +11484,7 @@ KW  - Chatbots
 KW  - chatbot
 KW  - Crop disease recognition
 KW  - Langchain LLaMa Model
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -11487,6 +11520,7 @@ KW  - Ecological Monitoring
 KW  - Mortality
 KW  - Multimodal Foundation Models
 KW  - Router Models
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -11528,6 +11562,7 @@ KW  - Groq API
 KW  - Normalized Difference Vegetation Index (NDVI)
 KW  - Precipitation
 KW  - SHAP Values
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -11566,6 +11601,7 @@ KW  - irrigation scheduling
 KW  - meta-analysis
 KW  - Schedules
 KW  - Scheduling
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - JOUR
@@ -11608,6 +11644,7 @@ KW  - Crop disease
 KW  - knowledge graph (KG)
 KW  - Mathematical models
 KW  - retrieval augmented generation (RAG)
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -11640,6 +11677,7 @@ KW  - Testing
 KW  - Chatbots
 KW  - Department of Agriculture and Agrifood (DoAA)
 KW  - Retrieval-Augmented Generation Assessment
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
@@ -11720,6 +11758,7 @@ KW  - domain-adapted LLM
 KW  - kiwifruit farming
 KW  - large language models
 KW  - retrieval-augmented generation
+N1  - <div data-schema-version="9"><p>not handled</p></div>
 ER  - 
 
 TY  - CONF
